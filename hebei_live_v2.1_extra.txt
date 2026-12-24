@@ -1,0 +1,37 @@
+# ============================================================
+# 直播源 v2.1 扩展包 · 影视 / 电视剧 / 综艺 / 少儿 / 纪实 轮播频道
+# 生成日期：2026-12-24   实测环境：中国移动 河北衡水
+# 判定标准：m3u8 能拉取 + 非点播占位 + 首个 TS 切片真下载（三关全过）
+# 选源规则：同频道只留响应最快的 1 条；带 auth_key/token 的时效地址已全部剔除
+# 说明：这些是“片库轮播”类直播频道（24 小时循环播剧/电影/综艺），不是点播库，
+#   填进播放软件当普通频道用即可。共 16 个频道。
+# ============================================================
+
+电影轮播【仅直播-无回看】,#genre#
+CHC动作电影,http://113.26.251.182:8009/hls/83/index.m3u8
+CHC家庭影院,http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8
+
+电视剧轮播【仅直播-无回看】,#genre#
+怀旧剧场,http://111.61.236.247:9081/hls/67/index.m3u8
+湖南电视剧,http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv
+福建电视剧,http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8
+都市剧场,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
+风云剧场,http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0
+
+综艺娱乐【仅直播-无回看】,#genre#
+山东综艺,http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
+湖南娱乐,http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv
+滨海综艺,http://traffic.jbh.tjbh.com/live/bhtv20/playlist.m3u8
+龙游生活娱乐,http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed
+
+少儿动画【仅直播-无回看】,#genre#
+卡酷少儿,http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
+嘉佳卡通,http://39.165.39.49:85/tsfile/live/1157_1.m3u8?key=txiptv&playlive=0&authid=0
+
+纪录片【仅直播-无回看】,#genre#
+之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+全纪实,http://39.165.39.49:85/tsfile/live/1126_1.m3u8?key=txiptv&playlive=0&authid=0
+金鹰纪实,http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
+
+其他频道【仅直播-无回看】,#genre#
+音乐现场,https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8

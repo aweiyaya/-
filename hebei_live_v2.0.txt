@@ -1,0 +1,63 @@
+# ============================================================
+# 河北衡水 · 央视（含春晚主频道）+ 卫视 + 河北本地  直播源 v2.0
+# 生成日期：2026-12-24    实测环境：中国移动 河北衡水（与家庭宽带同网）
+# 判定标准：m3u8 能拉取 + 非点播占位 + 首个 TS 切片真下载（三关全过才算活）
+# 选源规则：每个频道只保留响应最快、最稳的 1 条；第 2、3 条在“_备用源.txt”里
+# 变更统计：新增 24 个频道 / 替换 1 个 / 沿用 20 个（明细见 v2.0_变更清单.csv）
+# 回看说明：本清单全部只能直播，没有回看（央视 timeshift 403、移动跨省时移不可达、
+#   河北广电加时移参数仍返回当前直播，均已实测）。回看只能靠机顶盒/央视频App/冀时App。
+# 用法：播放软件里填这个文件（或它的直链）即可，频道名后面的分组就是按组显示。
+# ============================================================
+
+春晚主频道【仅直播-无回看】,#genre#
+CCTV-1 综合,http://114.241.110.52:85/tsfile/live/1/1001_1.m3u8?key=txiptv
+CCTV-3 综艺,http://114.241.110.52:85/tsfile/live/3/1003_1.m3u8?key=txiptv
+CCTV-4 中文国际,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+CCTV-13 新闻,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+
+央视频道【仅直播-无回看】,#genre#
+CCTV-2 财经,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+CCTV-5 体育,http://114.241.110.52:85/tsfile/live/5/1005_1.m3u8?key=txiptv
+CCTV-5+ 体育赛事,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
+CCTV-6 电影,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+CCTV-7 国防军事,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+CCTV-8 电视剧,http://114.241.110.52:85/tsfile/live/8/1008_1.m3u8?key=txiptv
+CCTV-9 纪录,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+CCTV-10 科教,http://114.241.110.52:85/tsfile/live/10/1010_1.m3u8?key=txiptv
+CCTV-11 戏曲,http://36.110.54.118:866/hls/12/index.m3u8
+CCTV-12 社会与法,http://114.241.110.52:85/tsfile/live/12/1012_1.m3u8?key=txiptv
+CCTV-14 少儿,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+CCTV-15 音乐,http://118.193.115.2:9901/tsfile/live/0015_1.m3u8?key=txiptv
+CCTV-16 奥林匹克,http://27.129.145.110:4433/hls/16/index.m3u8
+CCTV-17 农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+
+卫视频道【仅直播-无回看】,#genre#
+湖南卫视,http://36.110.54.118:866/hls/32/index.m3u8
+浙江卫视,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+江苏卫视,http://36.110.54.118:866/hls/33/index.m3u8
+东方卫视,http://112.46.85.60:8009/hls/31/index.m3u8
+山东卫视,http://61.136.172.236:9901/tsfile/live/0131_1.m3u8
+天津卫视,http://61.136.172.236:9901/tsfile/live/0135_1.m3u8
+辽宁卫视,http://by4.nty.tv189.cn/live/tm-dxlnws-4000k.m3u8
+黑龙江卫视,http://36.110.54.118:866/hls/25/index.m3u8
+吉林卫视,http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
+云南卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
+广西卫视,https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8
+甘肃卫视,http://183.11.239.36:808/hls/119/index.m3u8
+宁夏卫视,http://by4.nty.tv189.cn/tm-ysnxws-4000k.m3u8
+青海卫视,http://by4.nty.tv189.cn/live/tm-dxqhaiws-4000k.m3u8
+新疆卫视,http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
+西藏卫视,http://by4.nty.tv189.cn/live/tm-dxxzws-4000k.m3u8
+内蒙古卫视,http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8
+海南卫视,http://by4.nty.tv189.cn/live/tm-yshnws-4000k.m3u8
+三沙卫视,http://8.138.7.223/so/tool/live/20261205082241_00008.m3u8
+康巴卫视,http://110.185.237.164:8888/hls/30/index.m3u8
+
+河北本地【仅直播-无回看】,#genre#
+河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+石家庄新闻综合,https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
+邯郸新闻综合,http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+邯郸公共,https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+邯郸科技教育,https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+邢台综合,https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
+邢台生活,https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
