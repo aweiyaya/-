@@ -1,0 +1,1649 @@
+#EXTM3U
+#EXTINF:-1 group-title="春晚主频道【仅直播-无回看】",CCTV-1 综合
+http://49.70.189.165:60001/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="春晚主频道【仅直播-无回看】",CCTV-3 综艺
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 group-title="春晚主频道【仅直播-无回看】",CCTV-4 中文国际
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 group-title="春晚主频道【仅直播-无回看】",CCTV-13 新闻
+http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-2 财经
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-5 体育
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-5+ 体育赛事
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-6 电影
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-7 国防军事
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-8 电视剧
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-9 纪录
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-10 科教
+http://121.57.88.206:898/hls/10/index.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-11 戏曲
+http://36.110.54.118:866/hls/12/index.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-12 社会与法
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-14 少儿
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-15 音乐
+http://118.193.115.2:9901/tsfile/live/0015_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-16 奥林匹克
+http://27.129.145.110:4433/hls/16/index.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-17 农业农村
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",湖南卫视
+http://36.110.54.118:866/hls/32/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",浙江卫视
+http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",江苏卫视
+http://36.110.54.118:866/hls/33/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",东方卫视
+http://112.46.85.60:8009/hls/31/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",山东卫视
+http://61.136.172.236:9901/tsfile/live/0131_1.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",天津卫视
+http://61.136.172.236:9901/tsfile/live/0135_1.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",辽宁卫视
+http://by4.nty.tv189.cn/live/tm-dxlnws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",黑龙江卫视
+http://36.110.54.118:866/hls/25/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",吉林卫视
+http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",云南卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",广西卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",甘肃卫视
+http://183.11.239.36:808/hls/119/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",宁夏卫视
+http://by4.nty.tv189.cn/tm-ysnxws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",青海卫视
+http://by4.nty.tv189.cn/live/tm-dxqhaiws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",新疆卫视
+http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",西藏卫视
+http://by4.nty.tv189.cn/live/tm-dxxzws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",内蒙古卫视
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",海南卫视
+http://by4.nty.tv189.cn/live/tm-yshnws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",三沙卫视
+http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",康巴卫视
+http://110.185.237.164:8888/hls/30/index.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",河北卫视
+http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",邯郸新闻综合
+http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",邯郸公共
+https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",邯郸科技教育
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",邢台综合
+https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",邢台生活
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="春晚完整回看-4段",2026春晚 第1段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/be460343ae8b426584c1de743a248bcf/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2026春晚 第2段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/39a24b59b940488887440607c0cb0897/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2026春晚 第3段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/73bea2ad345143168bd0cfa18a70a503/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2026春晚 第4段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/16a9e8f491bc439db16cd17b549fa03a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2025春晚 第1段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/9b6e09fcd62b4d7587d42f35ff4a356f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2025春晚 第3段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8d0040e903cf42d88023a6a7733c2729/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2025春晚 第4段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a20db52f8119401db0213350756cd4ed/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2024春晚 第1段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/cc466477fdf5424bbef560d4f21c63f3/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2024春晚 第2段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/38258cef090f404487c1861dd7ed1fb8/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2024春晚 第3段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/54563366a22343fcafed5c0f8ab0362d/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2024春晚 第4段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2f4af5f47bf5409b8aa0048767e37b48/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2023春晚 第2段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/48e2e185cce44b978ca73f8dfef7d7cb/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2023春晚 第3段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2895bb6c6bd64eccb709d9a83cd10462/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚完整回看-4段",2023春晚 第4段/共4段 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/94b702abcf4e496ea4a86ac9a7d287a0/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 创意杂技《绘新春》 表演：Jonglissimo杂技团 河南省杂技集团 等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/0a15e78340504ce9957215ddb080f73a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 喜剧短剧《你准喜欢》 表演：张小婉 周铁男 常诚 等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c1a79c73585240ccaaaab8af48c048bf/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 喜剧短剧《血压计》 表演：郭江涛 余钦南 孙超 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/711cbf755a7442a6b329c39ff3dcef47/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 对口白话《谁的菜》 表演：徐浩伦 谭湘文 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4a2db39d39db4e92ab6f32b34e97ef0e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 小品《包你满意》 表演：沙溢 李飞 张泰维 高海宝 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d8292a341c424e4f97d4e516285d8685/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 小品《又来了》 表演：王宏坤 大锁 管乐 等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5152447fb2ad418fb6fb878a1e1b978e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 小品《奶奶的最爱》 表演：蔡明 王天放 松延动力 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/bb56bdef05ee42ecaa3f45fee48aea60/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 微音乐剧《每道光》 表演：王铮亮 汪苏泷 李现 等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/86a1aecc18e44bd9a3aa06ed42d6faf7/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 贺岁微电影《我最难忘的今宵》 领衔主演：沈腾 马丽 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/05e453c8026e4fac98e214829c6c43e3/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2026春晚 魔术《惊喜定格》 表演：邓男子 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e2370d4f44ba4cd6aed1cc242eb04881/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 喜剧歌曲《妥妥的》 表演：金志文 沙溢 李雪琴 等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2e0f225a880a477a8644a854cd97c976/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 对口白话《“骗”“假”不留》 表演：徐浩伦 谭湘文 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/819cd8fc2b1b4e18a3fcbd42885cc982/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 小品《借伞》 表演：闫佩伦 阎鹤祥 陈丽君 等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7c0726f92c83499ebc8054c8ff4dc85f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 小品《小明一家》 表演：刘旸 松天硕 宇文秋实 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/49f79b6e02f44b2caa2b0dcb5775bd5e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 小品《点点关注》 表演：艾伦 姚尧 李源澈 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2bf93e713b074e21a32394f2f868af9c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 小品《花架子》 表演：王宏坤 尚大庆 张海燕 李川 孙仲秋 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ef9a5e921e4e43f3ac8629a8ed87e501/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 小品《金龟婿》 表演：沈腾 马丽 孙千 宋阳 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d4a233f2f343492f922dc8a98937af1e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 相声《我们一起说相声》 表演：岳云鹏 孙越 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d28c1157a7f84802a18fe67cb2cb675a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 群口相声《没那么简单》 表演：金霏 陈曦 盛伟 董建春 李丁 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d1d09bf845d84b818d02853c5c71e268/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2025春晚 魔术《画蛇添福》 表演：刘谦 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/fbbfa664bc8f4761803e2a74650fbb5c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 《美人》（法语音乐剧《巴黎圣母院》选段） 表演：索拉尔 廖昌永 等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/edeec0b2203a48118839dfff09fea8e1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 功夫微电影《争春》 表演：袁和平 樊少皇 吴樾 此沙 等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/00c77d23fced4f17a038272fe58359f9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 小品《咱家来客了》 表演：于洋 朱天福 王继续 钟雅婷 关景天 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/54ddd4295ee74f8e928717f7a9e3480c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 小品《寒舍不寒》 表演：沈腾 马丽 艾伦 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4e412655c4a54753aacba56f4763c238/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 小品《开不了口》 表演：郭耘奇 谢泽成 闫佩伦 张祐维 滕哲 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/da04d44e8547416f8ed3dcfe42c6fbb8/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 小品《那能一样吗》 表演：蒋诗萌 何欢 章若楠 任梓慧 张弛 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e671597607264e04a7888575af28320b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 杂技《跃龙门》 表演：河南省杂技集团 重庆杂技艺术团 国家蹦床队 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/94d9ff3c6c164a7fa8c1df55237008f2/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 相声《导演的“心事”》 表演：金霏 陈曦 董建春 等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5be55f8a431244b2aa62abc836507249/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 相声《我要不一样》 表演：岳云鹏 孙越 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c7fb7e19f12e4050b318cb7eae7b00be/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2024春晚 魔术《守岁共此时》 表演：刘谦 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/97e1e72ad7754ce1969b47cf74d30824/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 小品《休息区的故事》 表演：郭冬临 邵峰 韩云云 黄杨 姜力琳 张大宝 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/612cf89d9df749fb85e48f8a47acfda3/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 小品《发红包》 表演：贾冰 沙溢 包贝尔 任梓慧 余钦南 闫强 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a5d648cfe2914e709eab26a1f0cdd040/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 小品《喜上加喜》 表演：贾玲 张小斐 许君聪 泰维 刘宏禄 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/db7e95b8aad7407ab5cffc4ea7162c60/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 小品《父与子》 表演：孙涛 王雷 颖儿 方向 王弋萱 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2fbd359689ca4d6cb4fa0fc60697ad66/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 小品《还不还》 表演：沈腾 马丽 艾伦 常远 王成思 许文赫 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/0d2f3c6631eb429bb6319d35562d2275/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 少儿舞蹈《星星梦》 朗诵：赵芸熙 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ffb579ed4b7843c09cf013afe9f45e3d/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 揭秘创作过程 小品《还不还》用新梗让欢乐节节高 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5ed2ac31ee644f948d6a3857f9a79ecf/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 相声《像不像》 表演：卢鑫 玉浩 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/185aecc48a2c47d09dc12401db71457a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 相声《欢乐方言》 表演：姜昆 戴志诚 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/cc97e9a9be92498682f91a473c61fe8b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 音乐脱口秀《快乐气氛组》 表演：大张伟 王勉 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/84b37212f09145cc8c3fb6f532b42d34/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2022春晚 魔术《迎春纳福》 表演：邓男子 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b373fc45656943e7a97cc5fa6fce67e1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 小品《喜欢你喜欢我》 表演：谢娜 肖战 鞠婧祎等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e797002821014903ac760a889ce67c62/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 小品《婆婆妈妈》 表演：贾玲 张小斐 许君聪 卜钰 孙集斌 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8630b45a08ee4aa5b59b86b58cb3f8de/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 小品《快乐其实很简单》 表演：孙涛 闫妮 王迅 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b79ca7076a6443c3826617c98ae89aa3/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 小品《父母爱情》 表演：郭涛 梅婷 刘琳 李文启等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b106bee23d86425fa65ce1bbf8e56aa2/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 小品《走过场》 表演：沈腾 马丽 黄才伦 陶亮 刘坤 魏玮 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/08bfee38845049b8a2dc398a790bdeee/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 小品《风雪饺子情》 表演：贾冰 秦岚 张若昀 沙溢 吴磊 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/0379fd4c129d40e68b4a9828894be659/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 少儿歌舞《“鼠”我们幸福》 表演：空军蓝天幼儿艺术团等 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/88373835a0ad40d4a066d9a6fd4d61d9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 杂技《绽放》 表演：西安战士战旗杂技团 广东省技巧队 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/04a4730bd3d84e3e8de4bda6ac4a0f61/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 相声《生活趣谈》 表演：岳云鹏 孙越 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5ac0c4384b7443b493bb9c525180a7c0/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 红裙小伙遭到嘉宾围观 “魔术师”李玉刚突感愧疚 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/31e26c0a4f8243109c3c12fd9fe3fc46/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="春晚小品·相声·喜剧",2020春晚 魔术《层出不穷》 表演：甄泽权 吴磊 彭于晏 彭昱畅 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8be41e0577f74e3888dca5a72c5fc757/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250521 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/447885449b0f43239ad60ced1563f364/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250514 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/218054cdffdc438fbe25abb1ee5845b1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250507 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/3e3d86d340a44cc8968b18f9cddb68ad/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250430 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/32e91667439b49c3af6df08adcae06c8/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250424 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/04ddcd5d45e64290b7150f309a28d4ea/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250416 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/55c89dfceb294dbda7bb18112f6b39df/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250410 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6efa979f83194dbaac440f60a7601e4c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250402 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/3ce385a21b3d405ba1184680991bd248/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250319 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/16137ed1229a4c43816292656f69f8fa/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250305 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/9417cf28fe684d5a91814362fc2f364c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250226 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b8453acd274245d181ffcfce825814a1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250219 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c0315a0b874e4c0b991c163b0547d7e1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250205 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/59864c2648f6496d867e0f8bdb29f282/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250122 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6290287c6e514adfa556decf5708edaf/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250118 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/eb9936b8d00d4f95940e60e47bee659b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20250111 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8e63399d56f54933b149839f3c724e99/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241225 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/9fb81693246a44be9b92b44e00eadba0/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241221 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/738fa69b64004dd69352dfe9b1f95bdf/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241218 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2b5e5fb72b96415dae2939621994376b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241211 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/43a188e7421147128bd9ab965176c542/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241204 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/15a80218fd2141ce826305d8fba46763/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241127 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7d87f69001a04e8390ff74533b128a3f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241120 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f5239fa0b22d4a259122798da1fb3b40/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241113 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e82472b486bb4b53b8ca5c9087b3d1ef/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241106 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/35a977babdaf45c2923fb742dc369b9d/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241023 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a9ab360a4cef409d9394b81cf064f97f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241016 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/fd836989971641bea2b26affaa908797/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241012 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b0c16796a6c441f7844e51f0647a7678/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241009 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f0c8c87a5b404b3b8e0216cac725b0b3/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241004 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/3014319e58e2485c92f27eee77e99346/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241002 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/3dc7d1a759fc4305813d7629e8fe8609/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20241001 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/28a1bfe07e284e9d9dfced066f9e9431/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20240925 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/bbbdc0598950420090fdb8a2bb1a1455/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20240920 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/fc53e15e707247349e49940699a7badf/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20240911 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d2a421814b8b44d79d4eacc26891050d/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20240904 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f2cfd5948cbc48abaa513e0999e3745a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20240828 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2d45dc584205452185501980880067ad/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20240821 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/38aa6aa734ae4f4bb7373149d9979f3e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-一笑一周",一笑一周 20240814 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6841f1c79e5b4c11a6428dc4e38ae118/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第01集 我们开业了 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d66ee75262cb42f2980d846034fd2add/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第02集 突如其来的差评 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/0bdb8232229244b2b3c2cf6255e8bbbb/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第03集 来自隔壁的助攻 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1121375c58604086b6d57021cf8db284/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第04集 姐，就是个传说 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1426e22451c7495480e0b369598c091d/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第05集 断片 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/29678cd02a1b436fb96651debdfbc9a4/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第06集 他乡遇故知 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5323b8269133486b8d9fe575321e4396/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第07集 一场失败的表演 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6d4ce982487b45e0946a90ca4337a541/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第08集 情有独“珍” [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/923444545a2041f8a28329c0d81f0d83/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第09集 作家的烦恼 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4ab984ab93d9410fb7ba4b66a1571cc3/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第10集 心病还需心药医 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8606ff7f47224040b84e110e536dacac/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第11集 天上掉馅饼 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2caf63d51b414ace8aa59865ab4adcaa/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第12集 病来如山倒 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/9c6a639d1040406eae2c0dc0586d9c16/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第13集 我不是富二代 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e64cd7c9de5b4f3099e05327c4544bd2/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第14集 成团的一天 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a81ccb64481743c49c0803862991fc24/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第15集 英雄救美 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/fe6d2f1ef8264b008799b967b283b5fc/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第16集 出租男友 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2cf8e7e622fa42199ae909741559dc6c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第17集 一天的甜宠 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b95ddd8263b1493dab2e969f3719dae7/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第18集 年轻就要这么拼 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/eafefaec1292489baa8763f9cbdd9c68/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第19集 明星的假期 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f315cee13dff44289f3a32f4e49e8b1c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="喜剧-属于你的我的驿站",属于你的我的驿站 第20集 情人节 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d2a3b0b6b9174971addcfc6a0c82e552/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第01集 桃园三结义 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/ad5c82c4c5624e70aecff9bccc3def95/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第02集 十常侍乱政 [360P]
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/cc77257e912645dfbc9e848de41f7882/450.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第03集 董卓霸京师 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/81a6ecf95d474f5b533de780b6b60a45/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第04集 孟德献刀 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/177c8c6a9d6044d320deac85ff146942/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第05集 三英战吕布 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/773bb16ef4ea45ce26af10a5a2a9be9e/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第06集 连环计 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/b11bfb478e104b1ed0ceaa99991df805/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第07集 凤仪亭 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/0b6b77b2c54a49d3fd58f2be7cbfc646/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第08集 三让徐州 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/3d25f0b9811d4382bfaa49a535370c60/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第09集 孙策立业 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/1191d5d50b2c4e5a53dc78b96676d067/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第10集 辕门射戟 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/2ec07302b30641493013e886523263df/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第11集 宛城之战 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/34b01f17900c484c572d03aac61a448f/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第12集 白门楼（上 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/f808287b59e248d43d1dd4b0df6d7c97/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第13集 白门楼（下 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/954d54449c6247b55b9f68a24eaebc83/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第14集 煮酒论英雄 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/a592663fcadb433485e434a7321dd199/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第15集 袁曹起兵 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/09f1a3b1f5984e788d72dbb33d59cb59/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第16集 关羽约三事 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/178a5da60b2242a294ea3fb3aae38308/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第17集 挂印封金 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/eea192138bc94e5837677bac0c37112a/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第18集 千里走单骑 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/616f49961c9d40cea49f7ab16947a236/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第19集 古城相会 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/17b33556c7a74ef355af3db9708e1ee2/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第20集 孙策之死 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/a50fa96a4c4044d7bd5b33b3bfbfb788/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第21集 官渡之战（上 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/c580099d02c445b694863c9b43b355f4/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第22集 官渡之战（下 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/96ef345237f64318c22905950bbf21bd/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第23集 大破袁绍 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/ff2549e11e0844862da21584190f2c98/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第24集 跃马檀溪 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/9c16dd24babb4a4947b1069dd4fcdade/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第25集 刘备求贤 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/6333a64627c545e625677c87a56c897c/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第26集 回马荐诸葛 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/24ac6a1499d5412b56c108bb560e65a9/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第27集 三顾茅庐 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/a3b64a04d1a44f59506abb9e85146efd/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第28集 火烧博望坡 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/acd07d16eab84d292e366d982cff8a84/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第29集 携民渡江 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/7adb82f098c046e48414f4864b34c37d/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第30集 舌战群儒 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/eb783c1a408147a0f65bdfb942461dff/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第31集 智激周瑜 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/77441af163004e54fc2fa4ab287515c4/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第32集 周瑜空设计 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/a004606eefce4653a96fec8d71002ad0/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第33集 群英会 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/6b5af81e8d3244eb5b1fabaf390fcfd9/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第34集 草船借箭 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/f16344113b694a369f7ffda6ef5d18f3/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第35集 苦肉计 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/fc873234ca2441e82d69188ed04a3095/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第36集 庞统献连环 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/48830656252a46c2ebb91bb857f63be7/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第37集 横槊赋诗 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/d1d2248bfd73486548707fb052d9a7e1/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第38集 诸葛祭风 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/b8e4a48828ed4a533bb695b55407469e/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第39集 火烧赤壁 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/e09c93619a17497c5a4701b5b55df265/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第40集 智取南郡 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/684bc8511a1d4e24efd0b0b401535306/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第41集 力夺四郡 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/74ac9ba4aa1240bd767700ba399cf5c7/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第42集 美人计 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/5f1593036d6d4bad7af33c9d23871c1c/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第43集 甘露寺 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/d3afd964cf0b4b0207280bbe9fe4229f/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第44集 回荆州 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/5d2ace38224c40e1927db9b42c43c552/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第45集 三气周瑜 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/1338f911e0ca4e24108ec2887070e5c1/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第46集 卧龙吊孝 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/759a0053dda54d29e9c47eb42dad99ea/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第47集 割须弃袍 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/04d279aa30bf4386b84bf3aed7b09887/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第48集 张松献图 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/9eda57485a2540808b09088757cb6ebc/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第49集 刘备入川 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/e198ecbb0a3944b0e8621aa4143895ce/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第50集 凤雏落坡 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/02ea7fa39dfb4e9a16fd22bcfa648672/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第51集 义释严颜 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/4525efc0e0e041cb7a9353a1b3fb332d/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第52集 夺占西川 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/be278c48647e45708246e88a179866f0/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第53集 单刀赴会 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/0e8631db6f254791c84651a237ccf965/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第54集 合肥会战 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/56f9c52b8462499c227e8f8b35f074ce/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第55集 立嗣之争 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/7cc7762a18d94ac772bbe994a46db303/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第56集 定军山 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/ad9629a0eeae4cd5dddee2bdd3b5c82e/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第57集 巧取汉中 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/e74ff48e3f2340ff621c07b076c90a2c/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第58集 水淹七军 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/8613042968954eaac2bd7f94d3b12fb3/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第59集 走麦城 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/4a5f53ae61ec4884fc8854a120763fd8/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第60集 曹操之死 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/b4aee670e845455fc0574095b93665bc/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第61集 曹丕篡汉 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/54a2d4a7094e4b4d1999babdd5bae8b6/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第62集 兴兵伐吴 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/2deac3adaf9346bf48c37e9fe9dbfe31/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第63集 火烧连营 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/c2ff599c8c2b41fb67335c80f13ea654/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第64集 安居平五路 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/7cbf994aa3fe4370efea1d865b1e58a4/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第65集 兵渡泸水 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/b5148d78d57b44f987167a939e599a24/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第66集 绝路问津 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/aae99dcd87e045fb5b37108885563dd4/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第67集 七擒孟获 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/b6764a6afc8245056549728867b38e48/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第68集 出师北伐 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/672ca26bb6694487d9c309918842fe2f/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第69集 收姜维 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/4757e7e3fdf74226f0d77a8863b15f28/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第70集 司马复出 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/4af3aafeeafe4163839b14b7a8ae6abf/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第71集 空城退敌 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/5539230b12cf4e7f87de398066ab8d7e/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第72集 司马取印 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/68f02b5ef12d49a91fd8e1a9c5290e63/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第73集 祁山斗智 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/931a28213edb4381e34975adfa3acd85/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第74集 诸葛妆神 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/7bbab05541534c6ed975bcb663d64a33/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第75集 六出祁山 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/d308b4c4efe449efec63479147f61f71/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第76集 火熄上方谷 [360P]
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/2189b31439d9472823a186bc0fbae652/450.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第77集 秋风五丈原 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/fe8fb22b6beb4df11e3f7e9862e74263/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第78集 诈病赚曹爽 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/3be5b7a23c56408385e933ba2f02b750/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第79集 吴宫干戈 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/0d2fbaab44f44f33b71b9ba62ccd8913/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第80集 兵困铁笼山 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/dd36979b403443961cf1d6a80b0c6d5a/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第81集 司马昭弑君 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/3a37a5b65aed4363a2aabda33aaa890d/850.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第82集 九伐中原 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/bfcd269f551e4537d068969afba9839f/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第83集 偷渡阴平 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/e4388bd474424b803d1341b576f00793/1200.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第84集 三分归晋 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/e24d3125cabf46ccae96f1956f2a7b94/1200.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第01集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/997aa3358daf4689ab671eea818c7434/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第02集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a452d5e8f9fa498f945ed6e3ae27a209/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第03集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a6b8f5e28b764cc5b3ccdca165b42d61/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第04集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/eafe85e853404e48b1a7c9a28e9cecb8/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第05集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a7187a1251b54028ba23c1e0d2ddbafc/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第06集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/0071e063ad1f44f5a1150203784f7c1a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第07集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1e3605a3648045988138c5cb629b4fc0/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第08集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7f7a7c1033ec4202a6ffa3b03c0d31ec/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第09集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8a10ecfd0ea542049a39df5b003641cf/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第10集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/224e04d61b8d4586bdddbbd9b61c0970/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第11集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/82a97615c7494287a1df1d32c31c8872/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第12集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6f8befa816b54290b178a56e5812541d/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第13集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/da308fb3a1d2476eabcca8f585e52e2a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第14集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6d170cbddf0a4b43be970afb2dc0076f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第15集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7df02e7852a24b20a3a81ed58a1bb27d/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第16集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/630601d6e9334dcf91ea9a268033eb28/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第17集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/16b36be5d7e34411a9615fcf8aa7784f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第18集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5e08dcc96c364b138e5a61fca67f0c2b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第19集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8213e3b866d04cfeb4a03db14c742ca5/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第20集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c1bdb8451b0b420aace9e993705884cd/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第21集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1e218c8430ee46a68e2ddfeff36bb994/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第22集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/661735bf84f645968482c61461193973/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第23集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2303b01e757746a499176d6239de76b1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第24集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/98d5c93f9a674953bd4e225b0d805b7f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第25集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a5e6b699a9ca4be99ec0910c2185149b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第26集 大结局 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e065f30d9f5d4aad94243eba8655a958/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第01集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/1c5134fb2bfe4e92e55526b1c906c858/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第02集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6e93980a98ef47ac3e164ea2caa53500/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第03集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/4f9ff271c340481e8db5cfb0411d306f/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第04集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/5bb1adce09e7455f020cb5b46271e6da/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第05集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e7c6733e6fb94a968a59e4a62def65d2/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第06集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7c59a75d9d5943648c3cd7b664cf9161/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第07集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e9bdebd4f35e43bd4dceadaade561bf6/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第08集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/4d0cb3fa5fee44e29b8dff99c07ac038/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第09集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/4d02b5eaabdf4bd287e4d5942cde4541/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第10集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/ffe6fadcc95c4c71dd78b29c81356d14/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第11集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/27fc4c5a68cf4430508422a5dc1b3a1e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第12集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/213dcb877e794ff9feb683a3b74d873e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第13集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/27ee63b5700f4d7e4c2cac8b0194b60f/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第14集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/5262d1fa3dc84dac664ae4aaa5769bf6/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第15集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7fb574a3e801454ae4b7d394f1daacfd/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第16集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f0ca1ef62bdc44d26a858e914c3c1d0e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第17集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/21371a7e6d894f329ed81d88fae43bb7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第18集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/4b431190e5ba40e3ab2a4781810ed7b8/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第19集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6d7f9b9c54ea4696e0f8cfbd8ef2dcb7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第20集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/5dd7be284ec24def408ae68299d78358/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第21集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/1843f7b8bfe54aab8d38a291b562c15b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第22集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6a867eaf41f74ac024e87b89d5c50164/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第23集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/d89be156bf764de8c7e59dadb4951fb8/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第24集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/c505fe2f1fdf404e342d2e933c746eb7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第25集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/b5af45139e594fa4335ccd9bbef0b0ca/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第26集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/62e59aed11d64c838350ccb17a6192c9/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第27集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f54f65d1f8974cb259ce298d92045cf1/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第28集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/60636c9d90d9446e1bf1fe8caf4ecf69/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第29集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f360461b20e94302d43ae6897e51fd21/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第30集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/ab14eeb53a884e5f8db134b2ef38d09c/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第31集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/5880b84ccaba4341e28b4ba08cd804f0/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第32集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/bdb149334c5444f5f0de758db02a8b0f/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第33集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/fe433a706adb477ff6ff949ce004de00/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第34集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/598cfb4255004a182d6e8993e6640272/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第35集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/fdbff7fba2e84bf8966adfae0a0a8ae3/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第36集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/5717ea45847e4a73feefe7b0a721dab8/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第37集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f4b62fdb2b3a45834ce40992a1d54b11/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第38集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/5ecbed7350f14f2bdb78e4807c986cd7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第39集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/8b625eaf653c425af92187a33dd33dfe/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第40集 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/0dfc6f73e3c9489064a45883774d5df1/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 老鼠爱大米 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e3f3d7d282ac4fc2850612883ca0f1a0/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 耳朵 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/8e9f1020e08a48058d56cfb47a557d6e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 老赖舅舅 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/c2d8198bf1944c368ba53545636fb7eb/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 曹操的碗 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/529ca5ab07b642e4b6cb318f357fcc99/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 我叛逆 所以我存在 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/0e3ab842da2c465c8425956a3e14583c/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 夏雨的善良 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a4093157cba64d9893b388956a141006/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 意思意思（下） [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7d5789aee63747a99fa04983518f963d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 意思意思（上） [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/52ed1541e25b4543880c8f9ea9f44f11/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 白吃的海鲜面 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/fe8e6428f8e34d238ef65e5344f556a1/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 一个篱笆三个桩 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/9213d8c9b0034bfabce84bfc81926698/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 爱心赛车 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/963e133ded2d45e4baea4c4ec8241426/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 赛车风波 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/8e410ad0fdd941629950a9b7aa2d7a14/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 谁说我都在乎 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/8d73c79780bd4e9dab0bc3717f8f92be/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 难忍的承诺 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/9f909edee8fc4c95a1317a58791fcfb2/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 誓不罢休 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/aba07f2f8cf54cd091d6697b41f2c86e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 成绩单 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/580e2adc34ce4337a6bfc69e2ef7b5c9/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 夏老师 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/c3b36bc5f5aa43b6a21b96dfcfd184d6/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 请家教 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/be55c74b59264fc0a1a53a5bab398f69/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 才艺大赛 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/ab4627a4f121430c8a54b7f1acd88b7b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 海豹的鼻子 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/4adf7a4e568547459e8e52fa533d47fa/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 走出抑郁（下） [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/bd4b7c03cd2b45288814131994dc3d67/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 走出抑郁（上） [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/b1e37c3c61344295a7b109f07e4d19ae/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 谁的自由日 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/ab9def26330d4a6383d3205d139b2d64/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 好人刘星 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/df45e9734b9e44d28f453414c474bcbd/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 拾金不昧（下） [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/630e81a217c24bb8aef98f9940d73cf4/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 拾金不昧（上） [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/155af567f4a4429ba643c1b43a481c86/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 一地瓜皮 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/9a96c3b57ca44b90bb6a9f1d056d1d2b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 借个小朋友 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/682b3d5defe74e4198b26d9f76c54690/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 一字千金 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/2a11b4c3167c436fbcc9fe6e8c24dffb/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 成功的劝捐 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/2efa176154fe48b1bf3e155191eeee44/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 与猴共舞 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f835b41170ce457f9a6ba7e80d88f8a7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 拯救老姐 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/0d5b72420e6947c39d19b278df9632eb/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 矫枉过正 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6ed7d64c041c46adad150fce8e964503/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 信任测试 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/93216c4c5d714efb95e0d8b36ad25f95/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 种豆得豆 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/566435fbc69b4c8fb2494a330cb7fe55/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 空城计 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/c39fea927d3144708a07fad9e415f663/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 爱的误区 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f87e53a95bff45d1a3490225c863da32/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 朋友贵相知 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f0e63c749d7f45dc91e82740c480d6c3/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 夏雨的X计划 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/2fc8acc44d3d424ba3ff0c5640be0290/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-家有儿女 第四部（2005）",家有儿女 第四部 雾里看花 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/165a597492ae43bb8b006e30d6eab2b3/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第01集 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f8e830096a934b48b7483bc7b5a09c14/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第02集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/d9119d2f4aa94f04bfe1d0548a00c8d6/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第03集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/04a7a6a31f0e410d9ac61235ae88ce1f/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第04集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/c915150903d543278d96db95c27d1e1f/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第05集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/045c8578bfba4f3eab90d2045d66ab93/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第06集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f4826e1569aa4b6d88cc84fac8038882/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第07集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6d723b27b736406c9dd529811e114194/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第08集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/98f06fd850044d07abe80ef120efc453/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第09集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e742ad333b164759b1b25d6f49930068/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第10集 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7bd16d6fa1364fda96dfdb2bdde83773/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第11集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7b04034d2b024db5996418f48b818604/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第12集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/5f1a916cde1446ca9ec13b5ffcf52714/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第13集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/197146065533421f8c790f2707e8d68a/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第14集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/b02a57c767104392b478a5703898dce5/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第15集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/84e1c6aa1e9747ecbce5313f7ca34f69/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第16集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/adf3e69302674593ad9ed541aabea5f1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第17集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/c075ca3006234ada979598e6e9e3fb5d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第18集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/01384847e48c4084979f18624ee127ed/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第19集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/1472d799ebba4a74a4224880bdeb3611/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第20集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6560845673e242e18196a7257ff0e90b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第21集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/104a797b5aee4cf2afa5ec857bc20ac5/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第22集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/cf96c932cdf44034b5035d348e01f690/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第23集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e06e9c2be87f4a7295d87370c1048686/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第24集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7632f18dfd69454890cae5e907b6b5f4/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第25集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/35560b155a7f4889a7551b21ebfc4adc/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第26集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/dfc3d38ed90e42929c8c0e1f3b54b7b2/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第27集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/74bb56ffa2314a28a4645c786a5e78d5/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第28集 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/344dc3ecb07c414fb979635b29cd5484/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第29集 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1fca0ac2b1cc4db894255cc8f7d15acc/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第30集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/cc0d6d210ae04cb990023ad2c4aeee22/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第31集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/cda50cc60cb2476599beb345e0e674d3/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第32集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/dcea38eca46e4ec783b5fd3a4eca584b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第33集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6adba4dd09e742b99ebd989c69ae0095/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第34集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/1cbc69fefbed4c2ca3b8c9984bcde312/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第35集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/665192c49a3e42d68ad4f77a1146a4cc/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第36集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e738f8a14c494b63b6fbca03d526508a/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第37集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/9578c64b3fce41ddad8e97adfc1ad482/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第38集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/95098d168c36479a89f7fef7dd2b7ee4/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第39集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/9fba6d784ff447838ad5769455576bd6/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第40集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/d20b914c6c6e4a458e033e9eeb8097db/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第41集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/302d1efd5cd1479cab4bb3e6a746df19/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第42集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/171e96adf61d401b8092babdbe8a2f5b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第43集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/5e35dbc7b206491895dbf96d5e162394/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第44集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f0d17aed5e4b4d55ab4e2f30b21ec56c/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第45集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e16545b0ae894cbe9a16f69dfe5c77c5/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第46集 大结局 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/56612eb2e14d4f199614d2beb80955e4/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第01集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4ec8c6c1bdd941b0b11280769b036e8b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第02集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6e2dceca3232483088e0e5584b121317/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第03集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f1fa5b30a4e947ee9c717ee67e774dc0/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第04集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f2f449d70f7445cbbe303bf263841c48/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第05集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/def60320376048d8a1fcc3305bc7cc31/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第06集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/01ac2eb2ec8f427d819aa20eb6c9b365/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第07集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ea37d4e041b64eec9153f01d830fb2fb/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第08集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8b89dff0c6e84143879949dd1262c32d/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第09集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/19411cb33e564875a868160d23404da6/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第10集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b2e012c8678748b9963f91428f2b4a19/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第11集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b675d5aa1df74f60933c64096ce5bfc9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第12集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/aea603a205654aa193cfec899d8fc7b2/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第13集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c27f0507635749feaa5d0cf89fcb47a8/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第14集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5226d33aa39544d8847a92915e6b1765/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第15集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4d9a0ddd09824466ba55af8ecdfcce4c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第16集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/960df2a2e0d94622b1e810e8d98ad1ca/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第17集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c10b25cfba394b92b51524317fc52c0c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第18集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ea80a959da844eaea96482e146ae5ea5/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第19集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7a5b6ef3aee7499a958525ce523b1c3b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第20集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/895cfa96ec1941d1bcd99927009f0fd1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第21集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a1dea3422b5540a8b206069ea5e1665b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第22集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/08e7f4a6250342e0a1fbc74f9f1bcb67/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第23集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c2ff03fbc518432fba347595dc03cd65/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第24集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/72dd6f6068c940688a12b49f7d32cc86/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第25集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/998839a3592a487ab0fa0a32bbb69594/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第26集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/629793237d2a49a0a155d82d99c8cda9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第27集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/9a989b7724464a6e965602ac7301ed69/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第28集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/832a46ada2a2422faca3f48df1bd5276/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第29集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4a77cfa4994c46ef9680e5290097bf8d/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第30集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7376660054124200886eb4d01807657e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第31集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/14c19d2d56c74de48fdaed08cc17c8f4/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第32集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/56f92c9c72404d8880481d188cb59966/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第33集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7d3fedb88c1e4924a39ff4796a40acc7/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第34集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/350998ce907d4ac1b1e6745a5747caba/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第35集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/43443bcb42ce43998adc23770cd657b4/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第36集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/33aaf2fc0dc54f4ab5f7048b39a5a905/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第37集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4dd67b672e1240c6b826964e80ec5849/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第38集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f538d74452be4bfab9906002202de0bb/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第39集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c6398c70481e4860854b7cefbcd73028/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第40集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/52e096398a184d658dbaa5a01d805ebe/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第41集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5f35bedd60e540d693130de8a2c1c417/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第42集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/48afe675ede044ccb8672d7076fac7f3/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第43集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/033ca13803b64def8d4c3765869f960c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第44集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a615464cfdac436ca6b6c3978462101e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第45集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5a54752ecf2840b48e7484cc21a077fc/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第46集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/3c08e878a8534148bcb44ebb37a39456/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第47集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/fe9800d0c3f847e28dc876d37494ac44/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第48集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/01e4e5e6a6a74ec69a0486239491bab1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第49集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/07128b767fba4060b006443d038ba9cb/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第50集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/0502786d8f8846b5b77a2318a71ac3e7/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第51集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b40a0f0d5ea4421caae1ff47b510423f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第52集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ec43328461334d0db184caf28144c81c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第53集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/3a934110add3484a834f4eca6c0d4b59/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第54集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/13a19ed4ff3a45eb8802e5ddde410452/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第55集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b70695edfaeb40ce879a1c624e65399c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第56集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1ab31876997442e5b4f547c88c3651a9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第57集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6c9031c0275248c78818e3f4f0e892c1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第58集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/dd67f1f3222a4081a2ef6abb23428aef/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第59集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/bd351445886a44abb761d0de544c92ef/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第60集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/78ed4b543bcf4e4ba16ba795930219c1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第61集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/66b13d57419c4310815c5d8c7499aada/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第62集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8599211b513a43daa8cab0d749156e48/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第63集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ad89c34201734391897fd40264ede500/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第64集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/0dcaf26fed9b4716be53675aced49ed9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第65集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/9d0109c9c2ca4300bfb7aea0587d8f1c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第66集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4e2b882e611640108af37327e48e0d4c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第67集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/cabbd835498b4f0ab169266445e28175/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第68集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/0e8cb635eb2645a6b1e7e83e3412b975/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第69集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f8d00c94a59743019354f81045f4f8ac/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第70集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7a672e4831b74e46a01c5f7384e6e592/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第71集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e99f290c2baa49168b823f0e60171bfb/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第72集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/fe5f1f54f5234c1dbf2d759a8b3f5b4b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第73集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/3a86611b984c4501bac3515e5033465c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第74集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/87131349548a469eb41e6cbfe325fca2/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第75集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/3120b0eaec244fc0b54ba33829a118d2/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第76集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/79f319d097c340458edda35c695bdf22/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第77集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/0754b5e598734e26928a369e1393fa89/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第78集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/52199ab3d54342c898e37f1ada08946a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第79集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4772ee1421f040379a8fe8ffacea7a64/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第80集 大结局 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8f81258ac0034e4796e58cd86c857fb1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第01集 高俅发迹 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/f6738984741a48885d5759bd848ce47b/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第02集 拳打镇关西 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/1c856271f1ae48745471ed833c2ac453/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第03集 大闹五台山 [240P]
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/1b9cf7c99d1d4231c6dc83a67c3d684d/450.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第04集 倒拔垂杨柳 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/3887d6f985c7404a440e369e31af25b5/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第05集 白虎节堂 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/86f7d23b7593419f290746a900c2df76/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第06集 野猪林 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/8ec8b168a1d24bd51fa5a8ad6eb08f18/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第07集 风雪山神庙 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/6695056f485f4872687548bb362166ef/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第08集 林冲落草 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/37272ea390224716653ab297bcd8f97b/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第09集 杨志卖刀 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/9ba1516946af4912e3c3a1b5c0dc5ff5/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第10集 七星聚义 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/59e40e41cdde40a343c010b13d36a3ad/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第11集 智取生辰纲 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/9614405a5b7f483a30d0c38f230a7e1c/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第12集 私放晁天王 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/27f8f25768c34c906130bc8503d24b97/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第13集 火并王伦 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/d6a222dca603432cec3cb88d1d3a039b/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第14集 宋江杀惜 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/faa6ae52773742405ebca28d3c9144be/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第15集 景阳冈 [240P]
+https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/dc60ca69ee2b4dce1fcf48b92382dcc2/main.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第16集 兄弟重逢 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/0ebb59e830b64c7488924aa1a1971a61/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第17集 王婆弄风情 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/e61f37174de54c5039507b91856b15a3/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第18集 武大郎捉奸 [240P]
+https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/7db4e2733e3f44407712f19e05f160d3/main.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第19集 狮子楼 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/68e2cd5776fd426d4fb52babbed3c58a/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第20集 醉打蒋门神 [240P]
+https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/c5be900a7d0f459c38926e80c34cd4a6/main.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第21集 血溅鸳鸯楼 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/db76494d096b4a1bc123adb02a5b44d3/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第22集 清风寨 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/4b10e2d9abbd4c96ac73b6be78e99f84/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第23集 发配江州 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/06b7a382c348474d8f8de09ed02d5415/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第24集 浔阳楼题反诗 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/69941177be29401c733168a2f71c2c07/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第25集 闹江州 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/105ea65d1fa343c45d446a8b673bc95c/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第26集 李逵背母 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/3de94d05dd324f39e0d7648569315654/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第27集 祝家庄（上 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/69fd4557fe9d4373aa9da694fda89d0d/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第28集 祝家庄（下 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/003b2ba8939a460f7e3a1a9c21161ce8/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第29集 大破连环马 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/d23fc7a7077c4e9373261d806638dfcc/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第30集 曾头市 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/3cb032113de1473a38b04db5a71495d1/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第31集 卢俊义上山 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/f4c6fcd0a4a044938c796abb8ab7632b/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第32集 英雄排座次 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/d5c147bcac584cc3e060f09102f6f889/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第33集 元夜闹东京 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/8e845c1bfaeb4e75c0805a885856fdff/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第34集 燕青打擂 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/23020b8791b2476041339fbd29ba2004/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第35集 李逵坐堂 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/acbd9573fb9c40920aa5458d7db15998/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第36集 偷酒扯诏 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/3d1a865e63e5491bd6abd1b36a9e9c6f/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第37集 大败高太尉 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/2480005c7dbe4eab3d2737bc47e5e074/1200.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第38集 招安 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/5a5fbd00faf44a10116b31b5a0f769e5/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第39集 血酒陈桥驿 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/248b0323f2314624a65bba883b85b79b/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第40集 征方腊 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/f9db6854e15145b1c7cc9f90ba9cd361/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第41集 魂系涌金门 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/518cce2409a04b41850d0b9fb832228a/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第42集 血染乌龙岭 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/60b99bdb049c4fc5b92b22bc0ce32f69/850.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第43集 宋江之死 [240P]
+https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/56df2699350848bdc05b4c9b5b70d657/main.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第01集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/733eaa900b0b4810b4e9493bd17da4de/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第02集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/0284c94e0c514949bacb06c0ee443ac8/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第03集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/b3b1c16c364a4687a0af53e442173aa9/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第04集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/4ab340fa0b744cf18ca4393536dbd45d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第05集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/65faf579329e4ae8a553b1f682b484df/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第06集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/fa2e38cf27ae4f0c976375f1d4a20540/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第07集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6a159b6d880d4f818f21acff9624fa1a/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第08集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7a078f902262415080abf75252c0435b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第09集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/9ff1b22056914877b6f99a7e92ba2ca2/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第10集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f1b9252992c14dc6b8d2b81b162900fd/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第11集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/c28d68ca4ff8488ea9441d88d32cb2ce/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第12集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/21b33ece576c487eb1e09bcc96de1f83/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第13集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7896c32d2b8947619968a5e8ac76fef9/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第14集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/d89cac0c8bae475293ac0f159a21339b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第15集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/db1f57edb7f047e7ac8a3cd0f9d157e0/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第16集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/9bf10b651cf64d75804d064651852986/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第17集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/afe4e365e41748eaaada21c6d6a6035e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第18集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/0bb6731558014cbf82c21fdb33ad6073/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第19集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/1d383cdbd986406486ae0c857ae908d7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第20集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6cfc915552ec4ab1ba2d5730ba6ed4c0/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第21集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/b0e78accfc9f4de99b19da5398788892/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第22集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/f96d1b6769114dd3a1e3e88b267c8963/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第23集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/1181ae507c9e49ad93c436c085bb704c/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第24集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/0fb7d3e890dc4737b857214a898767d6/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第25集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6c7abda884d54acda9da102887d30af2/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第26集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/1ea93222b6504392b891d4bf686db353/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第27集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/16a62d20726f4ae6bfd4aa54e07c89e6/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第28集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/2feb2fe198ad4e71ab5bdcbc3dd4506b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第29集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/20708bea646441e999c7a281ec305f26/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第30集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/182aa366b3be4c24aef1b4186dc80551/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第31集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/df9be1b675204147b4f7fc18299502a3/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第32集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/fb0b01c993014610a23b3d7b4632c47d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第33集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/684fe7849d7041ee88eceefc82c88aad/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第34集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/ad8a1437f7d74e1b833ccf37e7ce4b95/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第35集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/c9af0f392780480293e9670fc2ec6516/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第36集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/d3c9f74fb8104d729725f93fa0e2ea67/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第37集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/30fe231500054173aff4b269756f7220/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第38集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/d3842c0d84af445298df7fa8d7ca5d9d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第39集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/acd367482d6b448ba1c904d2a38483fa/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第40集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/059603ec3c4348b594a5addbeccf6643/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第41集 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/cbbf938695084fca8c756f0e2868b1f4/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第42集 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/19fa3bb6cbd848ebb02b12a5671da415/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第43集 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/60190659be2c4bc4ab49b1d2db9a40da/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第44集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/58c10b89fbbd43558d8404aeb331595b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第45集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/1cf8cbc1a0a44cc1bd382d3eb2da231b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第46集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/cfaf5052b5fa488283d7d69d53ec55e9/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第47集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/516edce020a5481695e1a4966af181cb/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第48集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/0830cff61e3a44d1b5ec0dd84adc2f75/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第49集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a6ac12784d2e47b2b9c4540dec6bd778/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第50集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/8745c1cb93bc4cacb951e69bd1627eb7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第51集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/9cd257fa44f1415db71e714da9740622/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第52集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/0be9efb9f7f940e891d7f09b86723d5f/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第53集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/feaa7bbb90564bc797f955f7160ac0fd/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第54集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/cc0aaa8940094894b122ce17c06ca593/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第55集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e3ba835f3ec140e69d56c62b5389b98e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第56集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a9c472210207447a9e2b988acf74b847/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第57集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/9279ace49ada403c8f5bcbb47a3140f6/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第58集 大结局 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/00a5af1e035a4104903774d89ba39809/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第01集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/2d1dde7f4b3145af5510c793ae2fa5f7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第02集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/8c9f6f7b67f245fb9da082b676495044/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第03集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/3f5f115823804be3dfd7a98d1777ef85/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第04集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6c0765b5baef4821f6d57dbb10e9d549/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第05集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/bee28b3edeeb4d2f80ea9eb1b4e6a9c3/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第06集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/32db5b41ca84482506a37d866b068b7d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第07集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/3446340aa5b24713613677b255363e59/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第08集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/4e58698f285a4bdd8b23fb8fd29d7010/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第09集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/483e9b2275cd46a0d67fb69bae8a1ac3/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第10集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a4a48f7b652a49876fce558a0d51c17b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第11集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/c35402ef59b6400acf98bb86807db67d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第12集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/84040fb3cc2a427fd83acb97df43b8b8/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第13集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a585387c501f46f66d085b9162b0bf59/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第14集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/099a8209bab94b34a815e39877451a3d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第15集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/1cc366091e3e49616170af8d6d7c14c7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第16集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/fed1bcf0d7624e4f95bca0b715087c83/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第17集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/638a41cb67ed406dc04659a90460cfff/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第18集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/2ef41f5948f64b4aa69fcd899cf3cfe0/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第19集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/2a1099bab6b34ac3f06fd3916ccb9291/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第20集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/53ee4699439d4341bf5ae6bfaa904c27/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第21集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/dde1d2d5ebb54a81f1725b97f47fbc48/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第22集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/951171c2b9ae49b810c8e0a3d3b5f06e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第23集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/b98d67daf4ae43384525e59dddbea43d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第24集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a6284a04358d40135d233e831a2b98ff/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第25集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/ce52a761bef74b3bdba6e2a492936210/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第26集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/41c88d6abfe549f4142c7cae465fba16/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第27集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/0fd0a71a3d99411773096eb5d9895231/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第28集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e2f3228fc337403110f81a8a5eb482c5/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第29集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/fbeaca3c694741d59db1f7b0c8ec860e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第30集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/226d504e8aa14b50769c07a1639b4cd8/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2002）",炊事班的故事Ⅲ 第31集 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7c447f95cc3c402ac9ce09bb24526df7/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第01集 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/19488aa89e294ccfbded952783d672cd/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第02集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b2c39d7aa8b34a738d6bbf320af4ec0c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第03集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7ef5667f4079410a933291247284523f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第04集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/fb75435bc13e4865b54298b09c303f0c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第05集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1c3b25a1e4e74e26b2c0db3c0e0c17b1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第06集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/915f5bb746f6485ebee3b8b5fc1f384f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第07集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/fa54dca1595949fea2fa66d6935544e5/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第08集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/bcbab0e94fdc42989df0e57e3acab91e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第09集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2f1fb6efde8c4ce0a75ba765d178dbfb/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第10集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2e64817b703a4cce8e4b1fc66f2eae2c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第11集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7ea9a9baf9d64db484c757a64ac30e21/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第12集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/70a91a3dc99e465baf272c9eeabcef40/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第13集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/02987699444c47efaee5fab558cf99ba/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第14集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5f3d06921f594450aead22250e8f2bf1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第15集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/80d73ba0742d4118af8d1c2acae19647/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第16集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/3505b1df12374041a5a60fea82322303/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第17集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/22b1acb07b124bda8448296977b27484/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第18集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/179f97d5478d4d1a879dbc525b7345f6/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第19集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/600e0d82fdcb4e559fda4f57a7653f90/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第20集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6edc7835f1e645f2880a8cb47ed8a2d8/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第21集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/19859f5a0bc64860aaf2730bb9528069/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第22集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/40c4e56198334bb0bfb478117ca541c5/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第23集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f2f5a5a8a5f249e1b4edc46abc44360b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第24集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/55d4e2572ed74409923041908494784a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第25集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/66b8a771af1844c3b8c949e568352a37/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第26集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7304af9c7d7f491a921478223ac638f1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第27集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/eda381d574bc465ab8ead7b0650fbd7b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第28集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1534ec6739ca4ce5a5ba671f262b5cf0/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第29集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7eba6e50b3f1412686b998fc6fe6db48/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第30集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/dd07a36d3ffc4e23830800642417fe35/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第31集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6d64783de38644008ffb352007fcf002/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第32集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/cad510a130df49d5bf245358e698f7c0/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第33集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2a9ecb9f79f0487aac06aca691c6d3f8/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第34集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/9a6199ae228349e68073aedf809d5b02/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第35集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e448956073f8406294c1fb851c62886f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第36集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/78bd878e3e3a4da189cde38225b2e43a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第37集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/86f232ca377442c68ab32335f24d83d4/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第38集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/df5953e4c6f04f2d844f9a18226ea4c6/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第39集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/36de98d0b6814ea58f1fff655b818fca/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第40集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ecbed38ff7834897aec23d4992c19e17/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第41集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2c01e0623d914ce9b80da19e5bee9dc9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第42集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/389250256974409e8fa253da48469e4b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第43集 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/06d6023b90504002a56df1d5bedce12c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第44集 大结局 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e3bc43b9022a4847b4071f58e468ce64/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第01集 林黛玉别父进京都 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/20ebbf9f9ded46ad4c7bcb8745e82bd8/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第02集 宝黛钗初会荣庆堂 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/d5c877d1ebe34ec72daa1aa39b47b9a4/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第03集 刘姥姥一进荣国府 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/420d4e01ef1e4c92d8436ebba81e9f20/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第04集 探宝钗黛玉半含酸 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7520e8639c8e44f6979ef89cfe3a0947/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第05集 王熙凤毒设相思局 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/385a9a25a04b42eca75f669f2662ff42/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第06集 王熙凤协理宁国府 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/ceb237eb7f9045bc99a1119349017037/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第07集 大观园试才题对额 [240P]
+https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/ea33774490c64016870cc4a1917e4941/main.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第08集 荣国府归省庆元宵 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/2dade9d66f2847377275299a97777023/1200.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第09集 意绵绵静日玉生香 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/e037806450534d1e5995b28bdbf58008/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第10集 听曲文宝玉悟禅机 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/41b6a820d5754baeae5ade8631d88ec2/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第11集 为争宠姐弟遭魔魇 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/3e0c12872d984df4255e6cb4f2684eba/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第12集 埋香冢飞燕泣残红 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/b4bcb55555e3461ad44063b762b76d50/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第13集 享福人福深还祷福 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/6d01cfa271f54b2023ac7f870ad43635/1200.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第14集 含耻辱情烈死金钏 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/3d5568a986c543461a754692edfc0065/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第15集 弄唇舌宝玉遭笞挞 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/ed5ff2417bd841585923b9aa81ddd4a2/1200.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第16集 刘姥姥嬉游大观园 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/d2c4f8489a9948f1d46ea4992db8c9b5/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第17集 变生不测凤姐泼醋 [240P]
+https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/94869b7e35684fd31203f0956bf4c35b/main.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第18集 鸳鸯女誓绝鸳鸯偶 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/b89e2c0dd0f84d00b4c3668efe19e545/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第19集 琉璃世界白雪红梅 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/9af0a8c410904195f7e941afa5e17339/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第20集 勇晴雯病補雀金裘 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/7a6f8bb7296440a951202ea3d7a182a1/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第21集 荣国府元宵开夜宴 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/eb2ee1eb94854ab22ec8f1863fd7cf2b/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第22集 判冤决狱平儿行权 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/20d74ae424724cdbb5f6e99db7f809e9/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第23集 慧紫鹃情辞试忙玉 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/824a2b6621a14fbaabf6222b5fb59328/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第24集 寿怡红群芳开夜宴 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/7e798836152e4a8f9b92ffb20f7e55a6/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第25集 贾二舍偷娶尤二姨 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/2fee15c4adf744eee5ddc69f1661863e/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第26集 酸凤姐大闹宁国府 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/623542cabb0b44e889cd20abebd17d93/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第27集 嫌隙人有心生嫌隙 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/e24cebc5691c4efd93794aa112c9f500/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第28集 开夜宴异兆发悲音 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/5f6836697bab40a29813f9a354b61af4/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第29集 痴公子杜撰芙蓉诔 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/03f060e3c4104a43dbb486bdfc0cd723/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第30集 大观园诸芳流散 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/168556721202426b25a46281929e3105/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第31集 家宅乱误窃通灵 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/401c889c38284f494626b1906e9701b3/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第32集 伤离别探春远嫁 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/ee2dd81b400045218e6077a56dfe3595/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第33集 惊噩耗黛玉魂归 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/de19d314679b4a21681ddc969683904a/1200.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第34集 强英雄凤姐知命 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/66d189f0956f42d57aeeb1b9294238f7/850.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第35集 大厦倾公府末路 [240P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/3c640b8742cc40c8363e16bfed49ccaf/1200.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第36集 白茫茫厚地高天 [240P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/76657202e61845b2913c7ba78d04c466/850.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第01集 师徒生二心 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/9cfcd212e885442da1136abc00bf3fff/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第02集 真假美猴王 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/cad7727301fe44de91fbc0453eda381b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第03集 险渡通天河 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6a500fa6498f470282a43d942f24a405/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第04集 受阻狮驼岭 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/65a0a079888f4a70a767f49670b4302e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第05集 如来收大鹏 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/28ca8397831a4a2ab9c057d8ad5009d1/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第06集 情断黑水河 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/478c843f1cde403a86a5f554233eaa2a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第07集 收伏青牛怪 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/a2f3e93d6638436684d38d0958951156/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第08集 祈雨凤仙郡 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c3c8f8548700405f81d83b521b98c93f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第09集 大闹披香殿 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8306d4be99f942bd855a2dbaaee333a4/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第10集 绝域变通途 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d78df84cf1f5407faac43ee813f4495b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第11集 泪洒隐雾山 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/da4e07fc3e5542bcb3913be780b5447b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第12集 救难小儿城 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6bfeb791535342c9a292e21bd628c688/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第13集 观灯金平府 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e6be1ae17c934531870c99bad774b60b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第14集 缉盗菩提域 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6d3460f4b84f46249d0f87f3d14276e0/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第15集 还魂寇善人（大结局 [1080P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ffcee615ee854ad8830f47ffd5b9f44a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第01集 猴王初问世 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/de6b5f12d48644f56e7817bdb6160359/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第02集 官封弼马温 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a48de4e1b75442370e771c8c3c6e054a/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第03集 大圣闹天宫 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/631277e81cb04c7f3d21c98600c0b51e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第04集 困囚五行山 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/844e4567d1134a11b1f4019257323adf/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第05集 猴王保唐僧 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/cab0751d7e6f41e33a3200b72f21b814/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第06集 祸起观音院 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/26fa791ac3334309142c1fb5f82f0519/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第07集 计收猪八戒 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/58bd7d46ba894935230d8d9fd9164d86/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第08集 坎途逢三难 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/ec6b870f201c4503b49e7ab14690f722/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第09集 偷吃人参果 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/e2bcdd96a4ad4f52d1e7ae93592967b2/1200.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第10集 三打白骨精 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/e23ddcf19d8849a8a81701527509d21c/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第11集 智激美猴王 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/21975e8096514546f2bdd0a7cf5277f1/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第12集 夺宝莲花洞 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/60325210c13c4d70bb45f08a15d905f5/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第13集 除妖乌鸡国 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a93cf220629f48808c97349084c8126d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第14集 大战红孩儿 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/dab633b5fb0847b97abb81a725f053cd/1200.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第15集 斗法降三怪 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/5dd8e3311bfc4ccb947c80e74c76fbb1/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第16集 趣经女儿国 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/6175f7af07cf42d88087111a4f1ad12e/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第17集 三调芭蕉扇 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/cf2c409d592d40f8ae08f8eacb1170f6/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第18集 扫塔辨奇冤 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/124843dc59534bfcce848fa747c709d3/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第19集 误入小雷音 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/d34bf004bccc4b70f72518b5aec1061d/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第20集 孙猴巧行医 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/36c8dbd429ce418498d663fce69f6e52/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第21集 错坠盘丝洞 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/748e143ad5b04e713a734080d780b3db/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第22集 四探无底洞 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/8798e66619bf45183906a4b71fa18126/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第23集 传艺玉华州 [480P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/2f54c41c20704d113d8950a9c21666e9/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第24集 天竺收玉兔 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/a2cfd34065da41825f3b7ab48ede818d/1200.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第25集 波生极乐天 [360P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/850/0303000a/3/default/a3a66b9c396a4c8bfb2bf3bd82375a55/850.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第01集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8919e74126ef4a6c910741f0b3126256/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第02集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5a6d23cf7bea418a9501972505e93a65/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第03集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/01d2e661cc0a4ed8844a408a4c5a0abd/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第04集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/535713d3c9fd47dcbb953017de70f70e/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第05集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/e50f7594a15646559e75dd157fee674b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第06集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d3bed0a5d894461a823bfada19e6257a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第07集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4162a8ea98e9434ba16d1c28ab0dbcae/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第08集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/f3ec309b48684129a763ead35ecd71b9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第09集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ab10710478bb4d5f84dac140e964af40/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第10集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c542adb8c34746d090faceec7e9684e7/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第11集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6c691d990137495285c0b07913a391ef/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第12集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8c3d1b61f55a4fcc8b0ceb5fb274a870/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第13集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/df7ada47bb044d57b04f7a6ce03abe25/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第14集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/dcce2adbc5114362819c89415daa629f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第15集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/56dcb28fe33a4c9482ff269d00114679/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第16集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/029a507702bb409081d9f36a50665c43/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第17集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/07a0ba856b6c4b48b1ab2ee12a104ac8/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第18集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/4d4d487a920b47d7bad8e8528ba7ef2c/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第19集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/251978a7cabc4295b2a7f9ff08bc843b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第20集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/d32ce46d58724935888e1da06ca65a53/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第21集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/02c63bc70be740c7a63541cd1dac6426/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第22集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/624eaa462899420ab9eaa1cb7fa12269/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第23集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/04e1aebe914a4a9d982cbce87934a697/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第24集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/18f149ab562f441d8032c296c0c342f4/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第25集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1441d55376f84f13acd8bef4dc0c6a0f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第26集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/20d51a3dd34b4267bc245889e52c7bc7/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第27集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b776a6f936464126a97d28960ce745bb/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第28集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/50dbe9b90c0544229c0f0c26fde97eda/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第29集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8e9de03ba10444b0a229aa183eb2d620/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第30集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/8b6ae2d3bf4c471182cbc5ebb59704a8/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第31集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/c372e982ba494473b18be5f7a683c910/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第32集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/529e4cac3a2a4c70a51a46255d6d7af3/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第33集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/5a4ff8d795c647a8817efd876083a8f9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第34集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/ab2375d85013425c8a2c5745bb85dbd9/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第35集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/7deb15cacac84cd6b7df37a3e3f68b6a/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第36集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/2cb5e19b928d4418b7127f05f8ebb0b2/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第37集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/fed4c8817d9f4cdab3fa89cc9b27d7ab/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第38集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/1ad72bcdbb844580b09ff25e57288676/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第39集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/9ddf1fba087646298b25dae332a582c6/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第40集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/6fe7ae0c3318405ea540cc614bfc5a61/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第41集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/93dce754cd5845cc858ae789ed7736dd/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第42集 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/949569a2323b45e8a83a4846569cfd6b/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第43集 大结局 [720P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/b13613b2b01a40e69d4a65f9748af49f/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第01集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/4b440d29c2f04100e250e88de6d3639e/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第02集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/6185da0649e54ea8c97f1da16dfd66d3/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第03集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/ec88dfbb53094879051de2bcf6789606/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第04集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/b408fa59fb44494836eadea8cc310b50/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第05集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/aa328733a948454f906ce8a5dcc60302/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第06集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/56d067b32059453027d63cb75375d307/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第07集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/3dd9b78a1e1e4ba86bcd9f91d9d1dc45/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第08集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/257afb3b9347440aacc24e83b7eefa32/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第09集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/73be82d0062140dc350710afa89d94fa/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第10集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/c02351c724d44413af9e26b478026a4c/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第11集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/b063484ce35b469eff0d8f96329f1b18/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第12集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/ca24849700f843f4deb1fb82c9014030/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第13集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/dd09e4ceb1984878594603aadb47c587/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第14集 [360P]
+https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/84c1a106eacd47e58024829c99ace1be/main.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第15集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/f17e5f8fac794b7c4b80cca4ae15aab3/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第16集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/0b514f104f6c46732b1fbb992bd3ca18/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第17集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/c8a49727eacd401e853bbfb2497affc6/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第18集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/1571de31f8a6436df2c255b20de9fac2/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第19集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/beeb0036ba4a47c52cf2c1b1295080d9/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第20集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/931870043af64f8eb7520fa6c398a506/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第21集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/e51a96cbcaba48c4a9a73a9a3fe235fd/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第22集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/751de140554d4b3412e2788179c8faa8/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第23集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/1d23e9a9eeec48f8ecf5f9b05041c0c0/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第24集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/d09e27cc023f44f3de7b5fab53ffecb5/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第25集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/f6430b822ef740aab1d58c82f6514672/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第26集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/cdfa74acf8ef436766a6e5b5e3237d6b/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第27集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/3212097f1826495e1a5d11aeedb6051a/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第28集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/2edee2512b32485baa981790a374450b/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第29集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/1200/0303000a/3/default/068e17482db14e183b38b496a5f3eef7/1200.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第30集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/f72c76a5cbf3492a795f66877092408f/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第31集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/49fe96be8c174c3e87b720b8f51400bb/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第32集 [576P]
+https://dhls.cntv.lxdns.com/asp/enc/hls/2000/0303000a/3/default/49e62a041d3f4e1ea7161971c2c298c7/2000.m3u8?maxbr=2048
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第33集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/a1643b70773f43dac7f0969778a938b4/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第34集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/336d4c3f9def41c969111db6e0c10b53/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第35集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/5550dd08069643963dc3fcb998d12d8f/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第36集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/12e33f8e85df4dc2252badb70a047866/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第37集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/34cb01177f5743c5d3bcddb064256c10/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第38集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/8761afce6c5047acca79748179875131/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第39集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/049bfa93f8a5486efe3bcb99b72b8366/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第40集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/748ae1dbaec0400259a90f8cd6e9d088/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第41集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/f401f838ae8c443b2be2009d36d56ed9/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第42集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/aa04abafbee049e9e154bcb4c3e1f58a/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第43集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/0b65caf45aa945f116838c8ebd23b4fe/850.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第44集 [360P]
+https://hls.cntv.lxdns.com/asp/hls/850/0303000a/3/default/12ee266a67f443c876ff4295b5731423/850.m3u8
