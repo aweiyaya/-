@@ -1,0 +1,1797 @@
+﻿#EXTM3U
+#EXTINF:-1 group-title="春晚主频道【仅直播-无回看】",CCTV-1 综合
+http://49.70.189.165:60001/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="春晚主频道【仅直播-无回看】",CCTV-3 综艺
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 group-title="春晚主频道【仅直播-无回看】",CCTV-4 中文国际
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 group-title="春晚主频道【仅直播-无回看】",CCTV-13 新闻
+http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-2 财经
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-5 体育
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-5+ 体育赛事
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-6 电影
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-7 国防军事
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-8 电视剧
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-9 纪录
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-10 科教
+http://121.57.88.206:898/hls/10/index.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-11 戏曲
+http://36.110.54.118:866/hls/12/index.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-12 社会与法
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-14 少儿
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-15 音乐
+http://118.193.115.2:9901/tsfile/live/0015_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-16 奥林匹克
+http://27.129.145.110:4433/hls/16/index.m3u8
+#EXTINF:-1 group-title="央视频道【仅直播-无回看】",CCTV-17 农业农村
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",湖南卫视
+http://36.110.54.118:866/hls/32/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",浙江卫视
+http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",江苏卫视
+http://36.110.54.118:866/hls/33/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",东方卫视
+http://112.46.85.60:8009/hls/31/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",山东卫视
+http://61.136.172.236:9901/tsfile/live/0131_1.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",天津卫视
+http://61.136.172.236:9901/tsfile/live/0135_1.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",辽宁卫视
+http://by4.nty.tv189.cn/live/tm-dxlnws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",黑龙江卫视
+http://36.110.54.118:866/hls/25/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",吉林卫视
+http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",云南卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",广西卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",甘肃卫视
+http://183.11.239.36:808/hls/119/index.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",宁夏卫视
+http://by4.nty.tv189.cn/tm-ysnxws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",青海卫视
+http://by4.nty.tv189.cn/live/tm-dxqhaiws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",新疆卫视
+http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",西藏卫视
+http://by4.nty.tv189.cn/live/tm-dxxzws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",内蒙古卫视
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",海南卫视
+http://by4.nty.tv189.cn/live/tm-yshnws-4000k.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",三沙卫视
+http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
+#EXTINF:-1 group-title="卫视频道【仅直播-无回看】",康巴卫视
+http://110.185.237.164:8888/hls/30/index.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",河北卫视
+http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",石家庄新闻综合
+https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",邯郸公共
+https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",邯郸科技教育
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",邢台综合
+https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北本地【仅直播-无回看】",邢台生活
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北本地-备用（时好时坏）【仅直播-无回看】",邯郸新闻综合
+http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1983年春晚 [576P]
+https://alimov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5MTRfNDAzMDAxOTlfNjYyNzMxNjcwMjBfMF8z_b_Beb3bda599f76c60c463c433ca7460153.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1984年春晚 [576P]
+https://alimov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5NTRfNDAzMDAxOTlfNjYyNzMyMzg3MTRfMF8z_b_B192356dadbc90d207ba16964d4c2914c.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1985年春晚 [576P]
+https://alimov2.a.kwimgs.com/upic/2022/01/31/16/BMjAyMjAxMzExNjAwMDFfNDAzMDAxOTlfNjYyNzMyNTAwMzJfMF8z_b_Be73c5abcbc0eeb2ec9fce6842e1362a4.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1986年春晚 [576P]
+https://alimov2.a.kwimgs.com/upic/2022/01/31/16/BMjAyMjAxMzExNjAwMDRfNDAzMDAxOTlfNjYyNzMyNTU0OTRfMF8z_b_B24f7d19f1132fa5d7f502f8377ad5567.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1987年春晚 [480P]
+https://alimov2.a.kwimgs.com/upic/2022/01/31/16/BMjAyMjAxMzExNjAwMDhfNDAzMDAxOTlfNjYyNzMyNjMyMDNfMF8z_b_B570493ed8f7200d4013a66b2d21b2de9.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1988年春晚 [480P]
+https://alimov2.a.kwimgs.com/upic/2022/01/31/16/BMjAyMjAxMzExNjAwMTJfNDAzMDAxOTlfNjYyNzMyNjkxNjBfMF8z_b_B8c835b83a92d25bde81ba22c5cd9521e.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1989年春晚 [480P]
+https://alimov2.a.kwimgs.com/upic/2022/01/31/16/BMjAyMjAxMzExNjAwMTVfNDAzMDAxOTlfNjYyNzMyNzQ2OTlfMF8z_b_Be477b27b9ce655d2372df56a5a3d96ef.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1990年春晚 [360P]
+https://gcore.jsdelivr.net/gh/aweiyaya/-@main/cw_1990.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1991年春晚 [576P]
+https://alimov2.a.kwimgs.com/upic/2022/01/31/16/BMjAyMjAxMzExNjI2MTVfNDAzMDAxOTlfNjYyNzYwNjUxNjVfMF8z_b_B8feb7b85888678d71bf37a259c6850f6.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1992年春晚 [360P]
+https://gcore.jsdelivr.net/gh/aweiyaya/-@main/cw_1992.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1993年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYwODJfMF8z_b_B647d10e431b4cc5e48e6c77347d69021.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1994年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxMjNfMF8z_b_B3dde97f36273f04403d4dc5eec611a35.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1995年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQwNzVfMF8z_b_B811c0dec6b9a3d3074a18522c185010a.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1996年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxNTJfMF8z_b_Bd841eae10ab1c9955ef55fbedfae6c45.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1997年春晚 [360P]
+https://gcore.jsdelivr.net/gh/aweiyaya/-@main/cw_1997.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1998年春晚 [360P]
+https://gcore.jsdelivr.net/gh/aweiyaya/-@main/cw_1998.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",1999年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQxNTRfMF8z_b_B0b5e52bc003285ef66ec0cbb2be08556.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2000年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxMTNfMF8z_b_Bdddf4e7ef0ff6cfd477857bb40e78419.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2001年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMDFfMF8z_b_B70592cb7c4054e9cabb675e849bbf4bd.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2002年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxNDdfMF8z_b_Ba6271d10b7e6cfae83759033a091f257.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2003年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/14/23/BMjAyMzAxMTQyMzQxNDdfNDAzMDAxOTlfOTM2MTU0MTk1NDFfMF8z_b_B182749d2cd2ea9323639254af385f24b.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2004年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxOTVfMF8z_b_B86c4430b82ff5a7f4e8132f6ee558536.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2005年春晚 [360P]
+https://gcore.jsdelivr.net/gh/aweiyaya/-@main/cw_2005.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2006年春晚 [576P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyNzlfMF8z_b_Bbc3703fc331dc994c50859c19aad28ff.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2007年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzMjNfMF8z_b_B00b069c7899976459ceeaa99353dfefe.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2008年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzNTNfMF8z_b_Bd7346962e61bd7b84e11a1fa6e4616f9.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2009年春晚 [576P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzOTBfMF8z_b_B29a36a85e0277f6c2a1f033ef7c10708.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2010年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ0MjlfMF8z_b_B8818807a00eed329a69fb494f405bd43.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2011年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/16/11/BMjAyMzAxMTYxMTA3MjFfNDAzMDAxOTlfOTM3MjcyMjA3ODhfMF8z_b_B8214200efc869dc6fcf99dad619fa4c1.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2012年春晚 [360P]
+https://gcore.jsdelivr.net/gh/aweiyaya/-@main/cw_2012.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2013年春晚 [576P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ1NjNfMF8z_b_B4fea55408dca4471a68a963ae096be59.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2014年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTNfNDAzMDAxOTlfOTI4OTY2ODAzNjlfMF8z_b_Bdee65c77f9e7b2120a185c919dad81d2.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2015年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ2MTZfMF8z_b_B4851f43f5a2bc2871a9b0ec87294a6e7.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2016年春晚 [1080P]
+https://1080p.huyall.com/play/negWPwZe/index.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2017年春晚 [720P]
+https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ2NDhfMF8z_b_B6527b0c2ce3dda1d9b3f34edd4fdb9aa.mp4
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2018年春晚 [360P]
+https://gcore.jsdelivr.net/gh/aweiyaya/-@main/cw_2018.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2019年春晚 [1080P]
+https://1080p.huyall.com/play/Qe1kDqZb/index.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2020年春晚 [1080P]
+https://1080p.huyall.com/play/xe7qkzQb/index.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2021年春晚 [1080P]
+https://1080p.huyall.com/play/7e5ogOqb/index.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2022年春晚 [720P]
+https://vod.360zyx.vip/20250202/qqHCLkGD/index.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2023年春晚 [1080P]
+https://1080p.huyall.com/play/9b6zx9Qb/index.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2024年春晚 [1080P]
+https://1080p.huyall.com/play/vbmmG3Ab/index.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2025年春晚 [720P]
+https://vod.360zyx.vip/20250201/36yBnoJz/index.m3u8
+#EXTINF:-1 group-title="历年春晚（1983—2026，一年一条）",2026年春晚 [1080P]
+https://vod.360zyx.vip/20260218/dmxGn05M/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第01期 [1080P]
+https://vod.guoluche.com/20241109/ZbbXLOXb/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第02期 [1080P]
+https://vod.guoluche.com/20241109/GY25b2Aj/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第03期 [1080P]
+https://vod.guoluche.com/20241109/aWmqWnnp/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第04期 [1080P]
+https://vod.guoluche.com/20241109/0wy63cX3/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第05期 [1080P]
+https://vod.guoluche.com/20241109/nnuoCGn8/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第06期 [1080P]
+https://vod.guoluche.com/20241109/GwbeS5MT/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第07期 [1080P]
+https://vod.guoluche.com/20241110/WoBNqqkF/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第08期 [1080P]
+https://vod.guoluche.com/20241109/hIcv2RhY/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第09期 [1080P]
+https://vod.guoluche.com/20241109/Z53Tnu8T/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第10期 [1080P]
+https://vod.guoluche.com/20241109/vIy6m7W7/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第11期 [1080P]
+https://vod.guoluche.com/20241109/dKhe102d/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人 第七季（2021）",欢乐喜剧人第七季 第12期 [1080P]
+https://vod.guoluche.com/20241109/sBxKrqr0/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人·老友季（2022）",欢乐喜剧人老友季 第1期 [1080P]
+https://svip.xgplay17.com/2025-06-05/153_oF5becMiJDDtvSL_Ey/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人·老友季（2022）",欢乐喜剧人老友季 第2期 [1080P]
+https://svip.xgplay17.com/2025-06-05/154_5J2AGkIZT4DESdUTkf/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人·老友季（2022）",欢乐喜剧人老友季 第3期 [1080P]
+https://svip.xgplay17.com/2025-06-05/155_S-jFhRhYl-ES1eWkhF/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人·老友季（2022）",欢乐喜剧人老友季 第4期 [1080P]
+https://svip.xgplay17.com/2025-06-05/156_I8OpD6jLU5dJgG68Qk/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人·老友季（2022）",欢乐喜剧人老友季 第5期 [1080P]
+https://svip.xgplay17.com/2025-06-05/157_7dhGn7t4pSWh3TzRsU/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-欢乐喜剧人·老友季（2022）",欢乐喜剧人老友季 第6期 [1080P]
+https://svip.xgplay17.com/2025-06-05/158_gbM2Ridvc7n5ZngKlj/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第1期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5825_jRv9NXcB1gldPt7-M_/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第1期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5826_o0DNVO6sl5Gek6GhsB/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第2期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5827_qV6xcvzSOqnF1H_T_u/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第2期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5828_dQQEkTG65AzGlmdQxo/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第3期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5829_OoZDX3zdFYQ63fU42n/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第3期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5830_WT6roxYCnsHA_b3Tkv/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第4期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5831_P2x272lIAXLMRekJgd/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第4期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5832_qWrXcY42_6GKDZu_9h/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第5期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5833_WYUFvOp2iYwuWAkpn_/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第5期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5834_MO7hsALaJmUo7zhecV/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第6期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5835_qVgkVur_rSpaIfxqk0/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第6期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5836_vD9QwObmZqqoJBjaAF/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第7期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5837_hhVmuCVMzj-8MZxtAW/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第7期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5838_HlOEHV_FdT5qAGQTLt/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第8期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5839_7swdNN7i09J9zxXxoS/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第8期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5840_pdbeHut_I5AYK1fQpE/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第9期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5841_WDGrU9kYvniy4uT2uW/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第9期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5842_RkBR5G6uTV2sI0cRqn/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第10期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5843_RYPIhv5tP5pzPIUO4y/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第10期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5844_UdZB_04DVN74iZN7vM/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第11期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5845_hAxUrDlriMgQe6DEhd/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第11期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5846_D5vo8X_wRj8aHEnRfa/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第12期上 [1080P]
+https://svip.xgplay17.com/2025-09-21/5847_-VSh8qq0qYINOCeKzB/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛（2021）",一年一度喜剧大赛 第12期下 [1080P]
+https://svip.xgplay17.com/2025-09-21/5848_8w83702JmyFCPYt5zM/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第1期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14316_eRf4IVXdTyINaqEmDM/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第1期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14317_qcWXBcxQqOvQLy7_Aw/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第2期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14318_y5bTy5FO54BeVka8K9/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第2期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14319_VjYPXeSa2IPXeRF1MZ/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第3期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14320_T_0inqz7-Fs5V_K_7x/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第3期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14321_ZoDfIJz4E-zCNrARxf/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第4期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14322_wL2b8xsAS-r6Q1s3dm/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第4期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14323_yvZ96HkaNOi1hifD1w/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第5期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14324_8VhWTwjOKcHfVltxPS/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第5期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14325_-EcYW2iHJ7ZJxDPqos/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第6期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14326_fvh9f2xlUHyKuEe2W0/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第6期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14327_wKgUYsCT2LntQy-C76/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第7期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14305_SXzCHPnGFxmJAqi64m/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第7期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14306_8mv5e6NwokyWtpRNeh/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第8期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14307_ZzLVLZj-qV5SnFipYD/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第8期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14308_RLk3rj2l4b_4iqPrck/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第9期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14309_6cQNxFE7EeHFDIRRP8/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第9期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14310_BuDTGFrkOKjuPW4aZA/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第10期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14311_AGb41GXbCBzq7Nebb-/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第10期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14312_jCyEImjPMcXfdV8zbL/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第11期. [1080P]
+https://svip.xgplay15.com/2025-04-11/14313_PrZFQumcsQiwaOVmgm/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第12期上 [1080P]
+https://svip.xgplay15.com/2025-04-11/14314_fwhrFzlAiB1hdmwrLs/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-一年一度喜剧大赛 第二季（2022）",一年一度喜剧大赛第二季 第12期下 [1080P]
+https://svip.xgplay15.com/2025-04-11/14315_AbBBz8SeLB9t-GVeS_/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第1期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11238_KA-5aINhuBil02c1zf/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第2期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11239_rpkJyctBenbd_xkVnt/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第3期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11240_uukuuk-l4EBnXpTOyg/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第4期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11241_DFBcYs40gZWvWCz-F6/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第5期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11242_aB4Fld8fuVFADGDc4A/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第6期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11243_cbJiXFWlbUYyP3HEvW/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第7期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11244_-7nN_IBofAkHk5DtY2/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第8期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11245_WoZb9SlKvRwl2_VW5a/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第9期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11246_D1TKUkKPvxUg83ty2_/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第10期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11247_nORJcIkVEIY1T3CyCx/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第11期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11248_II2KmaJRzbgBVC7U2q/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第12期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11249_bBzwYRakrwdvsPA6_I/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-笑傲江湖 第二季（2015）",笑傲江湖 第13期 [1080P]
+https://svip.xgplay9.com/2025-06-27/11250_IrIYZ0Vr44yOwAnDJt/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第01期 [1080P]
+https://vod.guoluche.com/20241111/cYaZShWm/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第02期 [1080P]
+https://vod.guoluche.com/20241111/Bbb97z6S/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第03期 [1080P]
+https://vod.guoluche.com/20241111/BZTOHjdx/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第04期 [1080P]
+https://vod.guoluche.com/20241111/aw0a4tMu/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第05期 [1080P]
+https://vod.guoluche.com/20241111/LdDCdEk2/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第06期 [1080P]
+https://vod.guoluche.com/20241111/h209fhxn/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第07期 [1080P]
+https://vod.guoluche.com/20241111/xLefMUrB/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第08期 [1080P]
+https://vod.guoluche.com/20241111/BB2iNBHW/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第09期 [1080P]
+https://vod.guoluche.com/20241111/jSCqFrMq/index.m3u8
+#EXTINF:-1 group-title="喜剧综艺-吐槽大会 第五季（2021）",吐槽大会 第10期 [1080P]
+https://vod.guoluche.com/20241111/fp5bUcd8/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第01集 [1080P]
+https://svip.xgplay5.com/2025-01-19/1_fo624V4r_d0jWSsPxr/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第02集 [1080P]
+https://svip.xgplay5.com/2025-01-19/2_KXV6APTPQNttI4WSLo/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第03集 [1080P]
+https://svip.xgplay5.com/2025-01-19/3_f9thYRCiGyNy6H6Ugh/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第04集 [1080P]
+https://svip.xgplay5.com/2025-01-19/4_QctQYS3QQ9RjbETnw0/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第05集 [1080P]
+https://svip.xgplay5.com/2025-01-19/5_IJ8RuER3NrH6pRwTTD/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第06集 [1080P]
+https://svip.xgplay5.com/2025-01-19/6_4CYAIBvqMyXrqEeG0D/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第07集 [1080P]
+https://svip.xgplay5.com/2025-01-19/7_EhRxCJnh16ae_d3p4I/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第08集 [1080P]
+https://svip.xgplay5.com/2025-01-19/8_VAHHvy6_QaTme59OHW/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第09集 [1080P]
+https://svip.xgplay5.com/2025-01-19/9_IiEl_5MG2fMDgUJTrS/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第10集 [1080P]
+https://svip.xgplay5.com/2025-01-19/10_fkpiM4Bjzr2VNVpIZQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第11集 [1080P]
+https://svip.xgplay5.com/2025-01-19/11_pH_v2L5dn9e8oQwqoH/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第12集 [1080P]
+https://svip.xgplay5.com/2025-01-19/12_FGBaYGzHsRvF4QUMKC/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第13集 [1080P]
+https://svip.xgplay5.com/2025-01-19/13_cgs0zHAe32pEvGvMCM/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第14集 [1080P]
+https://svip.xgplay5.com/2025-01-19/14_WS2FMpoy24z49c-uLe/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第15集 [1080P]
+https://svip.xgplay5.com/2025-01-19/15_hLFR1sw4DHXNmaL_h3/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第16集 [1080P]
+https://svip.xgplay5.com/2025-01-19/16_LI4403JsXfdy5WIOHV/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第17集 [1080P]
+https://svip.xgplay5.com/2025-01-19/17_ImvHX7qP5DGCXateV0/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第18集 [1080P]
+https://svip.xgplay5.com/2025-01-19/18_Hb91uob_MZrNPFVG3w/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第19集 [1080P]
+https://svip.xgplay5.com/2025-01-19/19_E6LmmuKmlwN-DVeitS/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第20集 [1080P]
+https://svip.xgplay5.com/2025-01-19/20_39G1dMiU3LWW5gYnXA/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第21集 [1080P]
+https://svip.xgplay5.com/2025-01-19/21_q8K2HKabDsT5X2yilV/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第22集 [1080P]
+https://svip.xgplay5.com/2025-01-19/22_S-VqYnYpdDtiLFiC0K/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第23集 [1080P]
+https://svip.xgplay5.com/2025-01-19/23_IdjNBZbh1DcQW538Kx/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第24集 [1080P]
+https://svip.xgplay5.com/2025-01-19/24_KbcBbkc10fnEP1McZO/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第25集 [1080P]
+https://svip.xgplay5.com/2025-01-19/25_7xDZhDLMfH07M5pBS5/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第26集 [1080P]
+https://svip.xgplay5.com/2025-01-19/26_SoxixSg_s7UVqywHqf/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第27集 [1080P]
+https://svip.xgplay5.com/2025-01-19/27_hWdPo7kdn-OvnTJdhD/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第28集 [1080P]
+https://svip.xgplay5.com/2025-01-19/28_xw842aXlMgBnKz2HIM/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第29集 [1080P]
+https://svip.xgplay5.com/2025-01-19/29_5U8JAX7oPFw6oUc5MK/index.m3u8
+#EXTINF:-1 group-title="电视剧-亮剑（2005）",亮剑 第30集 [1080P]
+https://svip.xgplay5.com/2025-01-19/30_RJE18X-bnFvIb9T5xf/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第01集 [4K]
+https://svip.xgplay14.com/2025-08-10/15339_7MEPDu4s2dSYnlsW8c/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第02集 [4K]
+https://svip.xgplay14.com/2025-08-10/15340_bcNmKnj0lv93l0hSRp/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第03集 [4K]
+https://svip.xgplay14.com/2025-08-10/15341_JOVJFVnKmlL50ATrvP/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第04集 [4K]
+https://svip.xgplay14.com/2025-08-10/15342_pO_WdOoRv664f8WarW/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第05集 [4K]
+https://svip.xgplay14.com/2025-08-10/15343_A9sFLO9hTIMXvrf-Op/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第06集 [4K]
+https://svip.xgplay14.com/2025-08-10/15344_rpuJv-G5FL0h9IjhMS/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第07集 [4K]
+https://svip.xgplay14.com/2025-08-10/15345_q-1OPYciWeNfKeRXn4/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第08集 [4K]
+https://svip.xgplay14.com/2025-08-10/15346_cA62MU41jgvppGP5Cs/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第09集 [4K]
+https://svip.xgplay14.com/2025-08-10/15347_l_D6smfnVY7eZhSns4/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第10集 [4K]
+https://svip.xgplay14.com/2025-08-10/15348_MlVxJOY5lQW5PmvKkV/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第11集 [4K]
+https://svip.xgplay14.com/2025-08-10/15349_5DOgvEpSM8Ka0sEUdN/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第12集 [4K]
+https://svip.xgplay14.com/2025-08-10/15350_XSE6fS5TGJ0BTv5_1U/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第13集 [4K]
+https://svip.xgplay14.com/2025-08-10/15351_7F9fUIFi9mRW17mSbF/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第14集 [4K]
+https://svip.xgplay14.com/2025-08-10/15352__zahlEaWPsIwn0SWZo/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第15集 [4K]
+https://svip.xgplay14.com/2025-08-10/15353_wEAeUHHjFXfZ-coqzq/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第16集 [4K]
+https://svip.xgplay14.com/2025-08-10/15354_aW8b-cO9KfIEzjKdAC/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第17集 [4K]
+https://svip.xgplay14.com/2025-08-10/15355_mnctNCcgRLG5FBxNK1/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第18集 [4K]
+https://svip.xgplay14.com/2025-08-10/15356_PtFJdLTsQzt_JCdUxE/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第19集 [4K]
+https://svip.xgplay14.com/2025-08-10/15357_zeF0UYgp0QxTlY8DgF/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第20集 [4K]
+https://svip.xgplay14.com/2025-08-10/15358_yiJj4P3pZHKdQ81ie2/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第21集 [4K]
+https://svip.xgplay14.com/2025-08-10/15359_9wkZn_1CtxPrDVxcc2/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第22集 [4K]
+https://svip.xgplay14.com/2025-08-10/15360_yaaC4PjVTxXj6HTIHm/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第23集 [4K]
+https://svip.xgplay14.com/2025-08-10/15361_2wdn3F8cC7rGzicZj-/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第24集 [4K]
+https://svip.xgplay14.com/2025-08-10/15362_y_5s2Udy_LGap1wkvk/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第25集 [4K]
+https://svip.xgplay14.com/2025-08-10/15363__X1HyLxGOfO8GIvIkv/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第26集 [4K]
+https://svip.xgplay14.com/2025-08-10/15364_efscaXHNZ_tntVQKZY/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第27集 [4K]
+https://svip.xgplay14.com/2025-08-10/15365_EqrNUh3aA7jFwKWAjd/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第28集 [4K]
+https://svip.xgplay14.com/2025-08-10/15366_AXSjy3HM9qQrBIaIyH/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第29集 [4K]
+https://svip.xgplay14.com/2025-08-10/15367_C6CwShS_7FsSctgJuc/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第30集 [4K]
+https://svip.xgplay14.com/2025-08-10/15368_Vls0mp2qlRApIQCBLE/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第31集 [4K]
+https://svip.xgplay14.com/2025-08-10/15369_3p_xAMxOXpT6LA6qTZ/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第32集 [4K]
+https://svip.xgplay14.com/2025-08-10/15370_Qrh-XfUDoxCW2-4K0c/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第33集 [4K]
+https://svip.xgplay14.com/2025-08-10/15371_ZvI_g3YTVm62xw3CK1/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第34集 [4K]
+https://svip.xgplay14.com/2025-08-10/15372_1tJSwNGr9s1TVo_lrJ/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第35集 [4K]
+https://svip.xgplay14.com/2025-08-10/15373_SHeXUc1fIsYYXr_KyG/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第36集 [4K]
+https://svip.xgplay14.com/2025-08-10/15374_0IiURDMl-vVpON5N2i/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第37集 [4K]
+https://svip.xgplay14.com/2025-08-10/15375_zp4dPw8IVTa87mE2Um/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第38集 [4K]
+https://svip.xgplay14.com/2025-08-10/15376_wlm82p1L-WHEPLJZW3/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第39集 [4K]
+https://svip.xgplay14.com/2025-08-10/15377_M6OzOEhewQyOnrWluO/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第40集 [4K]
+https://svip.xgplay14.com/2025-08-10/15378_n3wTP2xtQXMnTT6IkW/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第41集 [4K]
+https://svip.xgplay14.com/2025-08-10/15379_oyTQl53C4BLY-Dpdn8/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第42集 [4K]
+https://svip.xgplay14.com/2025-08-10/15380_jVO106APm_L8VX8Jwk/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第43集 [4K]
+https://svip.xgplay14.com/2025-08-10/15381_3ES98FEx_xBSHiOv_w/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第44集 [4K]
+https://svip.xgplay14.com/2025-08-10/15382_Hid9Ib43k8ehV9gVe6/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第45集 [4K]
+https://svip.xgplay14.com/2025-08-10/15383_CqeTOys6IHByXIvLHN/index.m3u8
+#EXTINF:-1 group-title="电视剧-康熙王朝（2001）",康熙王朝 第46集 [4K]
+https://svip.xgplay14.com/2025-08-10/15384_Hvu-maCq6OCDUIJ3B_/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第01集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32465_XZiORA8jX7U2uE9eBW/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第02集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32466_2MUf_SualLnUuWnYcA/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第03集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32467_cuEcJMNkicKeD7WliJ/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第04集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32468_zN5kkHDW_JBuDVjkX2/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第05集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32469_PNLRZfhHrhLAObSup1/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第06集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32470_9r3V2NeDIg5y2L6DHN/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第07集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32471_aNyhYlcTESRn5s83df/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第08集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32472_72nteC19glFkARzEQD/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第09集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32473_QiISN_oj6QNidD-ThK/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第10集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32474_Jhe3jHOuapAqJUId2K/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第11集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32475_fPHMgoqf_B4lS0Npjk/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第12集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32476_T_rkZesudQexzLNegv/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第13集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32477_8KgUyQiZdDmYILfAEd/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第14集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32478_cbJNapnuFKwKawFGmj/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第15集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32479_2q9niY2699A-E_jEM8/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第16集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32480_XcXvbpCw63VRe1KLnH/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第17集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32481_H2EISagR_vyEUfmMI1/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第18集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32482_xot8QjrcEBO912OrR3/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第19集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32483_tf-9YKu7jEcBoTtwT9/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第20集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32484_3Rk-fEBlMeCOuImIg7/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第21集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32485_swqniQp9NpFF2-VP9B/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第22集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32486_QLv4S6u7eQsfgwnu0x/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第23集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32487_CTtTihRZCcbbMa_NdG/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第24集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32488_ULfTF2QZb4RhkN6f_J/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第25集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32489_lIR8OLVKcYWCmOEtWy/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第26集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32490_LDcnFrGdHz9lOrK6Ij/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第27集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32491_MRHqqZAovLxzRScy3r/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第28集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32492_BDe-tiEaYI-DaPPyJP/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第29集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32493_-ygntKVzRwFYRx7LRc/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第30集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32494_k8POgwqm6v_1J42jMM/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第31集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32495_QrpIGnlJGOB1S9k252/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第32集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32496_iEt6CRr6meVd2aqGN-/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第33集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32497__oE1v3hEe-kWGg0EeN/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第34集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32498_nARHuEt_AuJPhSoG2D/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第35集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32499_w63LQpZuvn9_hxeTDz/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第36集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32500_-dGPn-eCwhYQoz3XG6/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第37集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32501_z01K384B4MG9zMvLlt/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第38集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32502_4Ld0aXgSTqst32-rW5/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第39集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32503_5eBwBpiSQino4uCRpz/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第40集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32504_E1P3UzSGV6jLva0Pvd/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第41集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32505_GU7T7IPzQFIHpwk5lR/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第42集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32506_Xzrv7GFG29wQ2HAhBK/index.m3u8
+#EXTINF:-1 group-title="电视剧-水浒传（1998）",水浒传 第43集 [2160P]
+https://svip.xgplay12.com/2025-07-31/32507_3vz-7hOdkC997k8kAY/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第01集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32381_MknA3S_F4ZGLuTwDMe/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第02集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32382_yW18XqjJwkDybEZ0q3/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第03集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32383_61_Kv-lRkB3JxI7FwS/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第04集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32384_79oD_lw0cnfYBqL3bU/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第05集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32385_EUBBIi8qkE4VDmtjTA/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第06集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32386_nJ9kU7H2a__awbFDwA/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第07集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32387_NiWEFAJ1ZzE0__kZYr/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第08集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32388_EfhZdG9dxbsG2Dunrz/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第09集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32389_Ls2XL--DUcaX8dp_z9/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第10集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32390_XNZ9zKyTyRa9UDk90q/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第11集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32391_c58UxnvdV4u7gKsi4T/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第12集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32392_uZtWa3Ts9ozRZTBXr3/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第13集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32393_rMW33O9JEkN9iLcfXc/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第14集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32394_iBvMw9eYKD7R4oXyZg/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第15集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32395_a0S7x1fLgxrLzadSUU/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第16集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32396_BJdd8VuLdTXvg5cTwh/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第17集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32397_OioZBAQPl056KqEtBR/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第18集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32398_dusMU1rW4wrskC6owv/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第19集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32399_Yi_BcP2O0foBpdnotw/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第20集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32400_S1hScCTdoiSomXZ219/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第21集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32401_gc9pZjs6JPyLsptt42/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第22集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32402_kjYjZ2GGJPe4azSXi2/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第23集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32403_SmD1Sc6OSelt2cuDD3/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第24集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32404_r4uf8J8wptNFGj2F8t/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第25集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32405_PB3M94iL64SG8ndf0O/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第26集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32406_nieQveCDDrEBlLjZ44/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第27集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32407_nElGYPGU_parqyovwp/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第28集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32408_5Z5Ud3C7z3792fDJ4P/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第29集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32409_VNW9NYbbzuRbWMs0rQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第30集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32410_6nR262xL3l-woPNjAx/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第31集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32411_WyPf8mhvltrNDuXA4U/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第32集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32412_mKhIgEahm3fvPsyP9c/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第33集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32413_8wXtSo5-8qa42Zzl5b/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第34集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32414_z6UMdMVROuyry6L-nJ/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第35集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32415_vWC1i_vdQluoaw2lST/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第36集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32416_hP0ZvMvoUwnwwr088y/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第37集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32417_WvVsbIkKLASIJLZDa0/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第38集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32418_bndp3pq4dxcEbecKyg/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第39集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32419_FsZJ6KS2LZVplZOugm/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第40集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32420_wX5pM9VrhPfqjOwDDx/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第41集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32421_CeJx_6ejN8qwmT0q8z/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第42集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32422_Rw9hUZaMAHSALMVzCX/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第43集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32423_LyqNJfP2iZsUw88X23/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第44集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32424_53bg2TEC9j5A6SxyLV/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第45集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32425_zxajMq4isZqEZdJVXp/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第46集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32426_HxT_dzjeVfqkkgOnBs/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第47集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32427_XZjmacope10vK-YfNn/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第48集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32428_pTX7rE7HCXy7l-_5E8/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第49集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32429_LLGDOgHRLGk0ktkBKZ/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第50集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32430_2i8WzI3SUmJ5eAIJsZ/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第51集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32431_7_w-yW302IsNqP9bh2/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第52集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32432_RMJoXUG2hKQ7mVYK2L/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第53集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32433_I3LBzfNpzGCPhry9hg/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第54集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32434_4oXM_Pa-BxO-pU9S-Z/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第55集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32435_FCdLZdzHfCG5z5nSTc/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第56集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32436_kW1W3zpdsWrRIm5F_8/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第57集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32437_i3wvXE19eULQitDuYF/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第58集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32438_lRLG40BqdFJF511GyQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第59集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32439_nWnpz8pf0RN5Njcnxf/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第60集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32440_4chYQXKppimSrfuwVb/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第61集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32441_ukt-C4furo1MxoB5p5/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第62集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32442_YpfyB0nXPc-UZcpCMy/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第63集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32443_1XdNeIcTcS2b_dLplm/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第64集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32444_FPo_JnKjmG5SDtHpKW/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第65集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32445_scTEZm5uwmpDIZEecu/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第66集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32446_oev9FgT26uXg002NSC/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第67集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32447_Qe7W3x5_JGwRQaxeVb/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第68集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32448_OXF-edTZXRe8BK8wUc/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第69集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32449_wU50ixWQmwe1ZaSJ09/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第70集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32450_EuzmltKv9NAFXTxAsm/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第71集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32451_ihn92NFbB_M4sMQgFm/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第72集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32452_b_JGTCM6dkI48HngVo/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第73集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32453_RaKY_-HqkcpWadwhDp/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第74集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32454_18Z8vgMcEQqfnHG4I7/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第75集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32455_M-I-mt7tJEtbtHwaZ_/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第76集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32456_WA8sRMSFuQSX9cvl2O/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第77集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32457_OtmZkwC9seiRw-D2tX/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第78集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32458_gldGU2PMu_rq6zfWxE/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第79集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32459_VrhhOXmOMK-cFF9YaE/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第80集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32460_LbyGTuQbuf8Mo6PGin/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第81集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32461_dIA5RL_nou0bTIxhjT/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第82集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32462_y1avVjCPY5xhh89grG/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第83集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32463_oqZQraKhDOB67-C98k/index.m3u8
+#EXTINF:-1 group-title="电视剧-三国演义（1994）",三国演义 第84集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32464_M7f6TpUHlnRd1Aqr8q/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第1集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7875_wgQbUhE-Whx2wHG2fc/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第2集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7876_me1ClrJzpdSngZRHeD/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第3集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7877_bMOqtawypOSsesw84U/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第4集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7878_BycJ5vHeND3duBaCu9/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第5集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7879_SznOOhBIJ9Fkz9ZbBL/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第6集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7880_wRZWwPmRyuuXZKg-qQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第7集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7881_UBqfXW4ougZbPpNi9t/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第8集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7882_iUhIercFH3k_by1pVZ/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第9集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7883_mobUKZHCWKmJXqG42D/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第10集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7884_E08v7q_oB64EYh3Bs4/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第11集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7885_cH7n2YdjpgisvJz-YD/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第12集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7886_QEB6kXl9fUHWbCm1JC/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第13集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7887_unzJJY2VVi1Ja6HNpN/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第14集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7888_bqpZ4vpeY5Vyf0pQzu/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第15集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7889_SGnZRvk-us5hutnukL/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第16集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7890_NhY9zHPF2k8vdzAQEJ/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第17集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7891_XKqln_B381pFxW5-gL/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第18集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7892_FXhfJ83zZ_zwne5xZ1/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第19集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7893_c4A_1p5tH5aXZK7xUH/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第20集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7894_esQWsvWl5eVt1wKDSe/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第21集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7895_VqFNms4-aMDt-cp31a/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第22集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7896_7QtAGRe9h4Z91tBlLH/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第23集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7897_L7n0A6l4wX5CmDqCM0/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第24集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7898_yC7L-oKj364Bgqz47Y/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第25集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7899__31u5z2AFTjkwF5Fe-/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第26集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7900_l6IMdBHxx16VVafjQQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第27集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7901_hdEhM3BWUWQcfbhxRS/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第28集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7902_IzeBtVnvSrUnFU54WE/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第29集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7903_wSiyPxpeEXQhEIX2Qd/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第30集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7904_la2EliRfy0EyHoaxFS/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第31集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7905_TpHFGACQbMt5QEwhJ5/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第32集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7906_HSgSH0t4eYaxz0VOY6/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第33集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7907_Cww_h3CnGZmmykkoPH/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第34集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7908_iIcOh-1wVg5RRHXuF4/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第35集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7909_6l5xP7k7lZuY3Pce5t/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第36集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7910_pF4ANF1h6bVYHycnCU/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第37集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7911__8m8z2PjUj3AS6Bcun/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第38集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7912_Ryp_GLX02CNmirW1F_/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第39集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7913_FRpEQoF4ve0_Yv38ai/index.m3u8
+#EXTINF:-1 group-title="电视剧-大宅门（2001）",大宅门 第40集 [1080P]
+https://svip.xgplay11.com/2025-07-17/7914_YUZjbbxcnrcheioIi3/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第01集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15385_i8viWOnyGfhPWWk2v0/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第02集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15386_ISssGIz9lUPWXTVGyH/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第03集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15387_c5uHT25PkSFk9VWQ-i/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第04集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15388_Q9c7jPOgCp9q3kSSyN/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第05集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15389_sg6uMJ5g4yC6TOe_IR/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第06集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15390_XnucP1fL8f-0n1Kh-l/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第07集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15391_WZXtv3cqhGhLWL0NUI/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第08集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15392_ct9R55GUALcGQQKZQp/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第09集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15393_9klOo38rzldQ1SwXpd/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第10集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15394_dwpCq3U39iK2JRZ5x7/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第11集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15395_ednf_EkCXj81WUtFtT/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第12集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15396_L522XzZBZrqM8__Qa4/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第13集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15397_ddIEU10YEO2vHtvtOU/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第14集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15398_vcbcHYuVP3gqJeVle4/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第15集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15399_90kzhFIfGjtb31yEEJ/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第16集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15400_vsFIuaomVXbr32yTJ3/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第17集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15401_zagB0DAxb8-IFOVOks/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第18集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15402_KEHKwdHT0qVDssyb3d/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第19集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15403_oa9rS4RD8BIrtoXo_p/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第20集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15404_zQHp82OW4B9phVmcqV/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第21集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15405_6amQFBjvHvC-6fr97j/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第22集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15406_55Wk56FKlSfR-kMq0E/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第23集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15407_Tz8Ub3AfGjvU1h1DwS/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第24集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15408_AJskSXSM65VGfCj7FN/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第25集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15409_OaXzj8qzCMMhezIgEi/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第26集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15410_3N1aVmACux1yn5xFuC/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第27集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15411_w9AfJ7hAwSh97ksf10/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第28集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15412_01XJmnO12G9JqORwWW/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第29集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15413_P_dOrbRizbechIMBtA/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第30集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15414_MFX1OzbuWldpmWxffV/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第31集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15415_paAw7olMlaG24a9Jkg/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第32集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15416_R4lZbXoqKp6ByPUF-O/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第33集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15417_LPvQ1AkyVA26bjAbp_/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第34集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15418_aV7ayTYn0kdJOqIWq8/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第35集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15419_a1RXs18s1Lbved_0XG/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第36集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15420_ZeUZR5lcyJFd5CmjLD/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第37集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15421_Jo9cBxVjNmskybB9vP/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第38集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15422_CTuByYYZ2IPklun-hk/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第39集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15423_bRKseXNsEaxysZ-ShO/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第40集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15424_ikU7kGSZbDAww3Wf-c/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第41集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15425_4iYKmycdR0nUh1zczj/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第42集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15426_Lwi-qVOK8luq3QQ4Sz/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第43集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15427_hkBqWSji8m3CxzJVUX/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第44集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15428_Lde4e_9FuWBelp-vfH/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第45集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15429_jYfPFeIRT_SaaWBLLt/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第46集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15430_YZKjkFWNtrLnPngOZi/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第47集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15431_fMNOZ6EXqd7tSa6BK6/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第48集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15432_1-Qt2R_Wr0KIONg7Xv/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第49集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15433_GluumG2s9xFj_OXIbB/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第50集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15434_MXLgAV9FYwQ1srNVBH/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第51集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15435_j0OkzNAgwuhSspezzU/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第52集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15436_3Xh_Vo_MekroatUqYz/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第53集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15437_pIJLZyc1HCx7AwDQWc/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第54集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15438_JGKJ7DcOb7n83aSa33/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第55集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15439_LxD_kzCaOakh4vikWj/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第56集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15440_SJfUJafLde20Afsgoq/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第57集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15441_EpZa4KBk_cJsE5cOmR/index.m3u8
+#EXTINF:-1 group-title="电视剧-汉武大帝（2005）",汉武大帝 第58集 [1080P]
+https://svip.xgplay14.com/2025-08-10/15442_4z0VYtB6wugmVAOcuR/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第1集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45512_t2PsiddtkyOQKCjnaH/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第2集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45513_t2H6x_AT2rViH6tbbf/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第3集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45514_LFkfVTkBaRXBIYEVCW/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第4集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45515_Gx5xg3zlNi7dp9NoRh/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第5集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45516_Ikfz6HJN6jwSz5CHo3/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第6集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45517_CxH8pV62Lb6u0VFPFb/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第7集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45518_cFqR4oPhKw4ZSTCVO2/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第8集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45519__plzVdy2m0diLCpGOi/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第9集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45520_k498wtbJYPxJm9uifN/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第10集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45521_e-0mEG8GsPN9DY0rx1/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第11集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45522_CzJ_-ysRDNYR1YO-X8/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第12集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45523_5IuyzOEBHzYMrCEfi3/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第13集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45524_b6zzB1PlpnissB4_8y/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第14集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45525_6p2c8T4Gnypr-FszuZ/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第15集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45526_ucjrvvg4SJaEFsb_o1/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第16集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45527_57B9_ZfHH64ND_9dFx/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第17集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45528_SG1WUsHmNrRjYJKS_A/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第18集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45529_1xhujJ6KFSxL1o2mXp/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第19集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45530_1Ssn2Vn-xzm3qXpYZR/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第20集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45531_2nmrDDpQkckNJbjN2m/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第21集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45532_UqMQBU6CMD8vbc6z-k/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第22集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45533_Q7lK-yHqUzbauW48nu/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第23集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45534_zrHeZiDuKACkM-iBfQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第24集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45535_BLJpAlihu5MRm_OX0Y/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第25集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45536_DGv7uSQR-JqykZG4pA/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第26集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45537_KEm6iQZ8HI47XKaTwL/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第27集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45538_d6kKrWeeYP4y_yZv0V/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第28集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45539_lLEXRoqmeoNWy9gvNx/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第29集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45540_dsiwN17bFxKBbALfif/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第30集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45541_dJhMmBN0meb9BcXn7N/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第31集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45542_QGrpYax_koc40K1Pxf/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第32集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45543_NFKNA6m8qXxXD1uFTT/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第33集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45544_d-BafGSoNGtSfoRuxj/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第34集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45545_6K0zaRRgfLe8RGII1A/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第35集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45546_GxeNEeRAguz1Ucjjri/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第36集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45547_KhOieO2ND48GiRfYY8/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第37集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45548_QTiE8Dalk1kRn_VQTc/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第38集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45549_9wA1lKwtkQ6Ys_WD8i/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第39集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45550_N88N9_thpQjFf23Y3n/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第40集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45551_aBajA6CBTeNk8hIJv6/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第41集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45552_TM6dmyBDtS6jKiETSc/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第42集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45553_jb55NtVfF2akLMIxeC/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第43集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45554_GjVBls2ShHKbIYLPjI/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第44集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45555_XWPVqbRyl8NQJJ-On6/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第45集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45556_j6x5Zaaoe5aPpRmtuj/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第46集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45557_9AB1kcPOjWdbAVoxj9/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第47集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45558_z3RJUydR75CxWCmgGl/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第48集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45559_G5MMD5pyDPBU-kAaRV/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第49集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45560_EEG3Cv0Pv2jJhg3PoI/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第50集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45561_jybQ44UnMtKvODtkId/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第51集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45562_xoM0m6aS61dU5NcYU9/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第52集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45563_8fcc07y9I78u6pqQ5c/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第53集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45564_SCxnTqWb5goH12Mbmo/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第54集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45565_dTbtBJJV8iaoitXRSp/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第55集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45566_Phakw0_bjhnVB-HouG/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第56集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45567_gOdLXJqFP7MT5_sS6a/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第57集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45568_IOWDGP5_rmu2-XLxb_/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第58集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45569_JU9G8tc7QAZLMhsbje/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第59集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45570_ZS2uYk-6XjxiPDKT63/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第60集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45571_SeLGhOaDcMHF1-Jybc/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第61集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45572_gLjmwPFEXrPe7D6onm/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第62集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45573_A-VHhSZ06iaR5m475F/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第63集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45574_m3QgNDL233gmWzqDky/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第64集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45575_knfViFSaJf1ckSSlQE/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第65集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45576_lfg_0JVLGjGadEzvHP/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第66集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45577_M4maldrOc-v-8H70Zh/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第67集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45578_vDI0ndxvHMQ1MBfjw0/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第68集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45579_bZ19VX_OtLPR9M3MmP/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第69集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45580_EVs54A_LrJw-weypDB/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第70集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45581_1okAcgRmRkS2_99MHv/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第71集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45582_6cfW8SZX4zv0jmIFim/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第72集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45583_zrA-uy9UPnqekeBrFX/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第73集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45584_lNViXYUzIXgRGBvVfK/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第74集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45585_4zgGxIFfAQxqiZUzit/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第75集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45586_XZUOutgyxekSQg4QsQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第76集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45587_rfJuJ7FdFiCy_uLThk/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第77集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45588_I1VsS8KeEN4eSzI7Mw/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第78集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45589_Bq5NsXHThqNleCQflh/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第79集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45590_jnMnMvh7_9_PRXwknl/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第80集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45591_1yvLNPgOH-CQmvjnM2/index.m3u8
+#EXTINF:-1 group-title="电视剧-武林外传（2006）",武林外传 第81集 [1080P]
+https://svip.xgplay15.com/2025-08-02/45592_PzZpgDhBtL0g0p8ns5/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第1集 [1080P]
+https://svip.xgplay11.com/2025-07-29/11424_0VoOOjLlGWk0ZuIAtv/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第2集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10772_t4JSkWx4JsBBQDa1sQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第3集 [1080P]
+https://svip.xgplay11.com/2025-07-29/11426_2-PLTUvYg3E681ASYr/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第4集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10774_piLwo2zZtXF9nTyqCL/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第5集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10775__CR2HGYU11jDKgzgag/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第6集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10776_C93EUCgiXb_auXgd6-/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第7集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10777_xm7G8UGAVO31dCTt3P/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第8集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10778_AXPgVlovo3FIloxcRO/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第9集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10779_0aCliOzeaYlZY-dlA4/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第10集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10780_TjoUvcuvOYGc14Glxi/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第11集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10781_WMQujBMm4RbVTr1sKb/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第12集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10782_0L4uVx3dHyL5DRIfN3/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第13集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10783_9bVjRM1v4JjvDt_nKH/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第14集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10784_D0Uc2UW-G877YqFHBf/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第15集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10785_y7qQebPWD6OJQHIy1_/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第16集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10786_RZeoVUVCDNf-coYUdg/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第17集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10787_0VyVqANP8j234Yg0v_/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第18集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10788_VuOn8yfK_BpFcLPpBh/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第19集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10789_AhJ5VfKsVkTd1snNSV/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第20集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10790_0IZpPS_Hsl2eqCBrWM/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第21集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10791_clQ5DcKVuQwsPmjE7Y/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第22集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10792_VdOkvdm57D0SYDUAOY/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第23集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10793_2FfEguQeEJv5tH2aEK/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第24集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10794_K1iUm9elkOtKsEKH7B/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第25集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10795_49QLMxFtfjy6AnbBYV/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第26集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10796_V7tsaCNUdduuR7OiM_/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第27集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10797_NPAO7Ua56u9V0fHOU6/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第28集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10798_TJVvU4ZxXonwLqY7Jt/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第29集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10799_lZGiLQRqqoGxFseFSq/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第30集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10800_NF494M4_5lbhVj9WOl/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第31集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10801_lMYbL0HYNzFxbLi7gs/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第32集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10802_tdnQnOaGs3fxCmPnJ8/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第33集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10803_vTlMSf-9qC7fT0yuby/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第34集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10804_sOBaSVmktnmZnsN3UO/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第35集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10805_f-YENLiQLE5MSVkRv7/index.m3u8
+#EXTINF:-1 group-title="电视剧-红楼梦（1987）",红楼梦 第36集 [1080P]
+https://svip.xgplay11.com/2025-07-26/10806_VEApA5BBSDxSl4Yyt7/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第01集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32357_esFG5FsrM6qptjKzaa/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第02集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32358_9d9pmWP3hyJr3xXcRP/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第03集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32359_tw6zY2Ha0eu-AOYZCA/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第04集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32360_qnWqh_WgtCA2H7IdS6/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第05集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32361_VNHjbKtgVepNAjRLVk/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第06集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32362_Oi4d8Bczpxos4_LWIC/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第07集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32363_dESnB9u0EUAnq6OOMT/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第08集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32364_HZs1jCiYXHhjo6tTPV/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第09集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32365_Wos5xNJHxTVKAF736B/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第10集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32366_pTnx6iMRFLStQea3aj/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第11集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32367_kndnZw0sVRaJTky_7x/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第12集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32368__aVi7DY2xax-VNtFWR/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第13集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32369_PySJ4HOOYgZ9AtzvNN/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第14集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32370_fpCezp-I4p6KMqpMGe/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第15集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32371_kOlCrxor8NCvvGcJpS/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记续集（2000）",西游记续集 第16集 [1080P]
+https://svip.xgplay12.com/2025-07-31/32372_zsRFYcZfX1SsIvaTxA/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第1集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12591_awphQ92f2JTXrq4fyL/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第2集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12592_h5yd6ur5BPTUP2ZMdG/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第3集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12593_FjhMqWLgiG2oH0moma/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第4集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12594_P_5G1r4iGi4ww-fu4R/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第5集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12595_ULWzzB1SzcIAHmQ-Bi/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第6集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12596_jVuMoMuES2R_cWXl8Y/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第7集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12597_-fBUiYdd82LQeE5fDd/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第8集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12598_L-zaTs4L-9oTwptusM/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第9集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12599_4N9kgCU2pHu_tNFpzB/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第10集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12600_2E8VaelgiQIBILO5DR/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第11集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12601_ImM5LdY25F22jKRGoD/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第12集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12602_3ShQ6NPVZn_3U4xKMs/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第13集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12603_phc-wKvmtvRK9lZYQ7/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第14集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12604_SJjDItpL4rT7mH7Jjm/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第15集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12605_HnTWCZ4YpG8vW66kj9/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第16集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12606_6pH7w0mSAkLpsfSD-D/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第17集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12607_FaIwLSJtSwyNVdT2h8/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第18集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12608_3qqtpZW1fEhehY-TWd/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第19集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12609_BDxgKo1NF3S2ahzHKs/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第20集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12610_wNrckt2QYG6fC3YnBC/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第21集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12611_BhLZwOteLLdupVuw5N/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第22集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12612_wMxEzt9K6Hi-7D0K1B/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第23集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12613_mVrSqfYH6M-_9_ofbd/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第24集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12614_7rZK-g1lj2FuwEy4t2/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第25集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12615_vzNDy-3NBHWuC4NXhM/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第26集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12616_JKeY5ZLMeebEUhF7D-/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第27集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12617_EXZtcq9i4b4eJJDCsv/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第28集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12618_FlXGOJ2WAF--jDdTGf/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第29集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12619_r04AxSLgAmsZJ02mA1/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第30集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12620_cjaXn167Rz8efEoyWt/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第31集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12621_8mzhGvUkDEFm0T20_6/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第32集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12622_n3cqXASVsSBrcjT1id/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第33集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12623_tqHoRPO-JdfZWDj5Zb/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第34集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12624_9BZDmZZRHXhaUkt8Tv/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第35集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12625_y-aI3pZX2yTATJTvKG/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第36集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12626_Vq2S2hd-AWVYi_CJ2W/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第37集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12627_B1i01Rt4FSJ9kMkwds/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第38集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12628_tNdLHx6C6bIDyRlc4s/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第39集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12629_sfUwWKzZHOVyy1GnMQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第40集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12630_MY6yiC3Uo4kcmfH1Xj/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第41集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12631_3lW_IQJos72pKO-nDt/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第42集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12632_pj1x-gi5ikaS3MxLXm/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第43集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12633_tCAZ8js9xRgpdHWp6X/index.m3u8
+#EXTINF:-1 group-title="电视剧-父母爱情（2014）",父母爱情 第44集 [1080P]
+https://svip.xgplay5.com/2025-04-13/12634__x63a5zgj02hhpe7a1/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第1集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5697_N2raCM7UPDyp_qBOkW/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第2集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5698_0Y_thJNCq4ATbDccmJ/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第3集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5699_WyyrhEgiJhnfYDPUu_/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第4集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5700_-kcuRL0fQ8KbRstYlo/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第5集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5701_wxqIlnlR7VpzB55HB0/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第6集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5702_x0f5wXHhs6_GoI8inR/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第7集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5703_422OiEb2pUkopXzHAL/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第8集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5704_IRd_BJrVPjp3_MxPre/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第9集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5705_QmjFd1a7-gWVN2YBCQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第10集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5706_Hf-T2FcKLmkqz7IQWU/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第11集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5707_IByGYAAaitCUhDgMW9/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第12集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5708_D-TLozD5qNSqDajFaq/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第13集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5709_NbC3cvZCF6uf7YzLuM/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第14集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5710_Bz5XKJj_7ZggGqKHrr/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第15集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5711_1QCimUo8iSbQE-axKb/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第16集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5712_Igtmv4asQToifFKQdm/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第17集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5713_byYwxVNQudLYuk17w5/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第18集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5714_BBzWqUVf36M9sZaX4q/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第19集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5715_62p-moqH3AKI8vpw1S/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第20集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5716_pFo6biQirOoIqAq5am/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第21集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5717_Q-2wKEewliIMeXBUM-/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第22集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5718_icAtRXePlhhsq8eH6L/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第23集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5719_kZ7VDXk6p4EcjYumqj/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第24集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5720_IinbNy8Ek6GgbnfF8I/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第25集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5721_iCyiRGrbjnkxUJSZ9G/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第26集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5722_8WEpvHKWYbTp5z3Ggm/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第27集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5723_a2nsyDhlh5T-9oS1Nz/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第28集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5724_MFckOh9Mue7LYBSzU-/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第29集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5725_jjOFx6ejml9e1Hadsp/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第30集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5726_h8R7jotheV7OdvfuFt/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第31集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5727_13TCU7lVUZapHQqUGH/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第32集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5728_t7-K7rDWSsCj9wwFpI/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第33集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5729_NMiaySVwcWFJPFJ5SF/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第34集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5730_Cw4vabVHJGfyWj166L/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第35集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5731_Y3QlxB7RFMdUKWZwX1/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第36集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5732_P3mX4d7EsTDdG6xuEa/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第37集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5733_qxbeV_2MarxRdFS9o_/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第38集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5734_ZmfTsELjZTjVi98OYb/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第39集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5735_mTNmXyfmk1QCklDqMq/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第40集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5736_3I8-Q5uYd-BJqDtmK1/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第41集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5737_oXzRDwhKjLvox44l5q/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第42集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5738_mYnvCJDsOjFxWgDsCP/index.m3u8
+#EXTINF:-1 group-title="电视剧-觉醒年代（2021）",觉醒年代 第43集 [1080P]
+https://svip.xgplay11.com/2025-07-10/5739_xtHuRoOctwjgXjTU_O/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第01集 [1080P]
+https://svip.xgplay3.com/2025-01-17/223_i70dDXnt87-jbaw2u0/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第02集 [1080P]
+https://svip.xgplay3.com/2025-01-17/224_-seaD7QqaqWwz9Nodc/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第03集 [1080P]
+https://svip.xgplay3.com/2025-01-17/225_6dWKTwPkyvwQLTkj0Y/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第04集 [1080P]
+https://svip.xgplay3.com/2025-01-17/226_SLodNIub7RLHs-MGeR/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第05集 [1080P]
+https://svip.xgplay3.com/2025-01-17/227_W0PRm7o7Q8ysivru6d/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第06集 [1080P]
+https://svip.xgplay3.com/2025-01-17/228_1lMV3MTRnIPJsuXgiK/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第07集 [1080P]
+https://svip.xgplay3.com/2025-01-17/229_2XZDVIOkAZC87sMagG/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第08集 [1080P]
+https://svip.xgplay3.com/2025-01-17/230_iBDyPVt9VikdjpLNro/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第09集 [1080P]
+https://svip.xgplay3.com/2025-01-17/231_phXytbNUHtkb-N6aON/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第10集 [1080P]
+https://svip.xgplay3.com/2025-01-17/232_RhhhHjKEHVLCEQZNR3/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第11集 [1080P]
+https://svip.xgplay3.com/2025-01-17/233_YeHfYD0VBs0XY3lBMm/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第12集 [1080P]
+https://svip.xgplay3.com/2025-01-17/234_P7GlHzOmE7rQg6qf3x/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第13集 [1080P]
+https://svip.xgplay3.com/2025-01-17/235_rdlRoF1TpQ54xqPDFr/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第14集 [1080P]
+https://svip.xgplay3.com/2025-01-17/236_kUDbfJdWYYXmIBiAHv/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第15集 [1080P]
+https://svip.xgplay3.com/2025-01-17/237_wOvtEaUU5tZvTDxTUa/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第16集 [1080P]
+https://svip.xgplay3.com/2025-01-17/238_RUF4thiWdfE9ptGnUd/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第17集 [1080P]
+https://svip.xgplay3.com/2025-01-17/239_SQjG3xfMzP7PkosSwz/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第18集 [1080P]
+https://svip.xgplay3.com/2025-01-17/240_6cHQJJqdLiYKds0WVZ/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第19集 [1080P]
+https://svip.xgplay3.com/2025-01-17/241_2U8FQ6UhDl6xtpCVtj/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第20集 [1080P]
+https://svip.xgplay3.com/2025-01-17/242_Fvz2Dx2DPiVmYviQEn/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第21集 [1080P]
+https://svip.xgplay3.com/2025-01-17/243_mG_XdX9nQRrUE_eQmh/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第22集 [1080P]
+https://svip.xgplay3.com/2025-01-17/244_af0nIvhW5QqMxEJmYF/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第23集 [1080P]
+https://svip.xgplay3.com/2025-01-17/245_uVXeQF2DwBEncVZ5VH/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第24集 [1080P]
+https://svip.xgplay3.com/2025-01-17/246_XIs3k6wCX8WHbIXUzW/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第25集 [1080P]
+https://svip.xgplay3.com/2025-01-17/247_nqptRukTaRGdb1rSLs/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第26集 [1080P]
+https://svip.xgplay3.com/2025-01-17/248_QJlI4jbRiAOyrdSaBE/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第27集 [1080P]
+https://svip.xgplay3.com/2025-01-17/249_e3k-R_DVINDcGvnIE9/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第28集 [1080P]
+https://svip.xgplay3.com/2025-01-17/251_OUYNss3htd_Gz_x5-M/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第29集 [1080P]
+https://svip.xgplay3.com/2025-01-17/253_Fw3_UlyCo21ojt8T8P/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第30集 [1080P]
+https://svip.xgplay3.com/2025-01-17/255_0AD2jD2iDgZTz8kXva/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第31集 [1080P]
+https://svip.xgplay3.com/2025-01-17/257_Jl3uVQSvFLJi197bYX/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第32集 [1080P]
+https://svip.xgplay3.com/2025-01-17/259__GoYwFkVBE-f4TGciv/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第33集 [1080P]
+https://svip.xgplay3.com/2025-01-17/261_LIZ72uoFCkGZHnOASO/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第34集 [1080P]
+https://svip.xgplay3.com/2025-01-17/263_oT0XqiImtYpWk69daV/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第35集 [1080P]
+https://svip.xgplay3.com/2025-01-17/264_3XN2MrRljx9mbOPT4p/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第36集 [1080P]
+https://svip.xgplay3.com/2025-01-17/265_QZdpPmRkLh7MjpcRwb/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第37集 [1080P]
+https://svip.xgplay3.com/2025-01-17/266_ODRQSBeZmLajKIF1d8/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第38集 [1080P]
+https://svip.xgplay3.com/2025-01-17/260_YsKjDzEM2uuMgnzBND/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第39集 [1080P]
+https://svip.xgplay3.com/2025-01-17/262_fmyr19Nta8TZ4gwj5N/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第40集 [1080P]
+https://svip.xgplay3.com/2025-01-17/250_O10XY7eeGXNNoBgtyy/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第41集 [1080P]
+https://svip.xgplay3.com/2025-01-17/252_FuMaB566Z7k0r-2JLN/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第42集 [1080P]
+https://svip.xgplay3.com/2025-01-17/254_MWP7KuLr_xOtIB71YD/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第43集 [1080P]
+https://svip.xgplay3.com/2025-01-17/256_fsf779Olr7e4HwDyUw/index.m3u8
+#EXTINF:-1 group-title="电视剧-雍正王朝（1999）",雍正王朝 第44集 [1080P]
+https://svip.xgplay3.com/2025-01-17/258_qz4dcD_ADyWzEBKohs/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第01集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32634_vRs7ftT87plG8lXv-S/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第02集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32635_VWNzZ4bZwBu3KuKtwy/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第03集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32636_pCHOz7Ef4QL4OllzNV/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第04集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32637_xBH_6h7p-xE0Y1X8Ix/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第05集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32638_2ZywXhapqx-fqZvs6q/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第06集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32639_CuW5I_GTONlpCfZI5c/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第07集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32640_8GH7E5SzO_P6B9jgTQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第08集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32641_mueeOMBM7DqmATsm1v/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第09集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32642_gmTClbgfYYzo6cSKfo/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第10集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32643_lr5EGauQrjEgC-7lcw/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第11集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32644_vkPyDgqD3CJ91iwRUr/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第12集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32645_A5Ddno7CGSaE5SrQHA/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第13集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32646_YFy6LYq0cEKcW3i5sP/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第14集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32647_5w29NRaSmNlQ2asphF/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第15集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32648_RYs2jZ1Y-gQIM1ltQ3/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第16集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32649_h7XFOq_NxmviLv1yYx/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第17集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32650_BIeqHgqCSTOe7u8fbQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第18集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32651_84c83wrskHLjfrPSTi/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第19集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32652_KHcmPMnAs9K5qt8MZn/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第20集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32653__dQAydNfYlPXOW_hJ4/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第21集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32654_H2O4sN0nBGApg20x7b/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第22集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32655_x3FKK7N823lW7aU8hL/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第23集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32656_slqU_iWFdp_L3A4095/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第24集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32657_K2n0BZbVib4P83D9Il/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第25集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32658_h1uK0t6qjVH-UOc8Vi/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第26集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32659_CJ0BgNh-8z5Nd14Q-J/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第27集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32660_ZSISqqVZDP4DhgFk8c/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第28集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32661_dCsmIbPMouabGb0q3L/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第29集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32662_AqdcnP3NbDI3bLrhF4/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第30集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32663_XB-yg2sp9Yz163Twi5/index.m3u8
+#EXTINF:-1 group-title="电视剧-炊事班的故事 第三部（2007）",炊事班的故事 第31集 [1080P]
+https://svip.xgplay12.com/2025-08-01/32664_EICcr73IDyoaKQrHn3/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第1集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39535_fZBtfZMeutKkkh6DEp/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第2集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39536_XU6HA2pMJEnevaok5F/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第3集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39537_3cw1iC-5NXTPNXhuhr/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第4集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39538_vHTwS2eT9KGMuiyipM/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第5集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39539_G79QDEyT-0JK4vwTyt/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第6集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39540_hhG6nKzQwifUwsVTlU/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第7集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39541_CUubQvF7aMm4BQ1ENC/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第8集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39542_0HYMdVT0A3Jhk1jMqo/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第9集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39543_UUtCLTol7Skhs0zZvD/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第10集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39544_THTQIZLSgjhUdVaN8h/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第11集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39545_dehAIqpH7DFPjICRhy/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第12集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39546_CMZj3HxkDFEnlcBQcw/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第13集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39547_VwxtNzQrZAx8R0uEk2/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第14集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39548_lNHDwtiXBjO6KcuY3j/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第15集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39549_rJmnvEe9HSC-oQiXo_/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第16集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39550_G51cL7jkCGH6j89Sqn/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第17集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39551_CjgU7UYd1r_Bg1AS8Z/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第18集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39552_fxiQsanDLKOI4h0Lmh/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第19集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39553_f1_PN1WxCuv7Cx53SR/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第20集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39554_LXM3uETx02XAwwiHuR/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第21集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39555_44P-jA5nE0Ff-DAcfo/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第22集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39556_NdJ4Ay701J9UEhpdxl/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第23集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39557_XbeV0kJq2SH87dr3nP/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第24集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39558_AJXTai3DTTjoM5ADQZ/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第25集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39559_0esjbr-qQN5VPZIqE8/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第26集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39560_lM3B_sf5XLH6mh76PE/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第27集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39561_VDZYnyTsr9X4nQKUaD/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第28集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39562_LeRBv0Kmxe9MzQT66u/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第29集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39563_Nc6d3AyJzSSluj0xrc/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第30集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39564_xNOG7jOioQiWSzt1nN/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第31集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39565_1TjFUZTTrMb5fkwyF6/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第32集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39566_0pLTmQrtOuuxzkIj99/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第33集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39567_PKn86KaQJUIA4-MuPm/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第34集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39568_SJRy_NRDCCA9SbyuvL/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第35集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39569_y6Y4TPQa_Yw5cXeNN2/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第36集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39570_DYruYttWgBqNmIWWsh/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第37集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39571_9LVN6hPhqq49maxyiF/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第38集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39572_8ElSm2_Mm19qObCwv2/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第39集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39573_tOkdMgqYFDxoLkQ_0o/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第40集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39574_-Gnshtx2IQv4YchUo7/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第41集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39575_aVcXBUBtJI2M0-P9jI/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第42集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39576_QIEwSwqi7TosVNuFQv/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第43集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39577_tvnw3Tfj41IG7p0oXC/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第44集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39578_F2pCdmG-DT5kcIr2WU/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第45集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39579_2zfEL3DLqppbA-ilPJ/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第46集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39580_ASjM6Wc9vdifJqFxmd/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第47集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39581_oYPgz_OZdrT1NGpmgJ/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第48集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39582_rPj72JCNR_NJZM5b5k/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第49集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39583_KOZTK5NF4Ztn8RWwtK/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第50集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39584_TGXxzbDjeGT96XzcqF/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第51集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39585_yy2fHtRTXiIYcXOyNm/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第52集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39586_R6bpI9KVJtOOwOXLeG/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第53集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39587_Tlzj03GoAiFNeboRaq/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第54集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39588_EOGlnEUvSIwNwdyJRP/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第55集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39589_A9AvZnmJwpY5IfH2KY/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第56集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39590_goBVlPoI6zjO4ei1CW/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第57集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39591_FPt3CtM-1gqKZe71W0/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第58集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39592_4VLX-aozaf-sV3idzU/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第59集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39593_C-qLDMIWMWNJQlrExn/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第60集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39594_8pTr3A0y2kg-SO6f0e/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第61集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39595_EHZSI0cocWhipco31m/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第62集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39596_68nthdvhwxo1s4ZDDT/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第63集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39597_i3X-jLWKiX0to0G6_1/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第64集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39598_a8FRQpB9-nkrZbjoJv/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第65集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39599_H51AH5PtrNQ8v0-qJX/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第66集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39600_2FS_yeMSU_x9eYRSzH/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第67集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39601_3qYsBEjj8n4ieLHKY-/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第68集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39602_r9et5rpVsowryz_04o/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第69集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39603_z0MUawwXBUNI34eHAL/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第70集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39604_6v3YGeWcke5hK0Zv8l/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第71集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39605_nQHRjeHjDvOpG_GuXg/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第72集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39606_HCv41d6n-9ZQdncZ5J/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第73集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39607_E2nyda9u_y4B2jZdSo/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第74集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39608_2Xq3kBXO-qjkMnfohg/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第75集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39609_0rDWFYtGhbAwQljOne/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第76集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39610_yQUi86hej83zsETLo-/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第77集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39611_MW4zcjFupas_N3HeWM/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第78集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39612_JVAKisxjSdvBhVYIO5/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第79集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39613_5H5J3U0Yt5PjMBa8aQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第80集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39614_8BT8UB-0bSq5vy5e7R/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第81集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39615_BMueHiRELx15o8Gfw8/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第82集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39616_sL-Fazf6XmxFklU7Gl/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第83集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39617_KbivgAK0IGmzFsTMae/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第84集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39618_zOl7X7MWyWvh_rR-R-/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第85集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39619_WIEqNRClpqEibz1yxk/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第86集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39620_E1tffeGzBmfGGZ-HzT/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第87集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39621_KknjfrE0lWQ-Ycp_sD/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第88集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39622_Wp9cdlwUhCBZYAkSD8/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第89集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39623_9AvGJRtgyln6rC_HbQ/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第90集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39624_QwknQEspDDNw85togZ/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第91集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39625_DBMjaRXoMacFL3lhXt/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第92集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39626_soTa_FTWeZ6eaKZxpo/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第93集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39627_luK7V1nxPRiAevrNcK/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第94集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39628_aqIEy1cudsoH1hDPAX/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第95集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39629_SuJtOgQu7UfutYZGNO/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第96集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39630_Lji9bq7zyAap-9hiwt/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第97集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39631_piB9xROGmC8n0p1loD/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第98集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39632_4xbWdy-5Tybpm7dRKv/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第99集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39633_5YKxoBEtncGkSmUy_h/index.m3u8
+#EXTINF:-1 group-title="电视剧-家有儿女 第一部（2005）",家有儿女 第100集 [1080P]
+https://svip.xgplay11.com/2025-10-10/39634_v8yiPD_SZYDfVhHDHy/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第1集 [1080P]
+https://1080p.huyall.com/play/negPEVDa/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第2集 [1080P]
+https://1080p.huyall.com/play/7axmxNEb/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第3集 [1080P]
+https://1080p.huyall.com/play/zbq9n5kb/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第4集 [1080P]
+https://1080p.huyall.com/play/oeEBpXma/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第5集 [1080P]
+https://1080p.huyall.com/play/6dBymv2b/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第6集 [1080P]
+https://1080p.huyall.com/play/7axmxzzb/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第7集 [1080P]
+https://1080p.huyall.com/play/9avkvwLb/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第8集 [1080P]
+https://1080p.huyall.com/play/Pe9mNj8e/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第9集 [1080P]
+https://1080p.huyall.com/play/wdLRzGpa/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第10集 [1080P]
+https://1080p.huyall.com/play/vbmPjkEa/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第11集 [1080P]
+https://1080p.huyall.com/play/xe7k0z8e/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第12集 [1080P]
+https://1080p.huyall.com/play/mbkPLKrd/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第13集 [1080P]
+https://1080p.huyall.com/play/mbkPLKKd/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第14集 [1080P]
+https://1080p.huyall.com/play/0dNRBKmd/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第15集 [1080P]
+https://1080p.huyall.com/play/ZdP8El2d/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第16集 [1080P]
+https://1080p.huyall.com/play/QbYRmBWd/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第17集 [1080P]
+https://1080p.huyall.com/play/Qe1DNM0d/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第18集 [1080P]
+https://1080p.huyall.com/play/PdR7JXze/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第19集 [1080P]
+https://1080p.huyall.com/play/NbWR0K4a/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第20集 [1080P]
+https://1080p.huyall.com/play/zbq9n5Db/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第21集 [1080P]
+https://1080p.huyall.com/play/QdJRxAvd/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第22集 [1080P]
+https://1080p.huyall.com/play/7e5g4EAb/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第23集 [1080P]
+https://1080p.huyall.com/play/xboPl9kd/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第24集 [1080P]
+https://1080p.huyall.com/play/Le3GXr4e/index.m3u8
+#EXTINF:-1 group-title="电视剧-西游记（1986）",西游记 第25集完结 [1080P]
+https://1080p.huyall.com/play/kazoz5Ob/index.m3u8
