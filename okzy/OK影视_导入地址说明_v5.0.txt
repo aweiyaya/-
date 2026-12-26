@@ -11,16 +11,16 @@ https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/okzy_23sites_v4.2_20261225.js
 
 【这一版是什么】
 把 v4.2 的 23 个苹果CMS直连站 + 「大佬接口」里无 Guard 守护的 6 家爬虫配置合并成一个文件，共 520 站（直连 69 + 爬虫 451）。
-每个爬虫站都带自己的 jar 字段，jar 统一镜像到我们仓库 okzy/dalao_jars/ 下（jsDelivr 分发），不依赖别人原始链接。
+每个爬虫站都带自己的 jar 字段，jar(镜像文件后缀改存 .png，防 jsDelivr 对 .jar 403) 统一镜像到我们仓库 okzy/dalao_jars/ 下（jsDelivr 分发），不依赖别人原始链接。
 
 【来源构成】
 - 精选23站直连（v4.2 原样）：23 站
-- 宝盒：69 站（jar: baohe_BH1116.jar）
-- 潇洒：112 站（jar: xiaosa_spider.jar）
+- 宝盒：69 站（jar: baohe_BH1116.png）
+- 潇洒：112 站（jar: xiaosa_spider.png）
 - 影视仓（与二月红/茄子内容完全一致，只留一份）：37 站（jar: tan2_spider.php）
 - 肥猫：43 站（jar: feimao_2e31d.png）
-- 枫斗：197 站（jar: fengdou_18.jar，XBPQ 加密源由 jar 运行时解密）
-- 动漫：26 站（jar: dongman_fan.jar，其中 18 个是 py 爬虫，需 OK影视 python 版）
+- 枫斗：197 站（jar: fengdou_18.png，XBPQ 加密源由 jar 运行时解密）
+- 动漫：26 站（jar: dongman_fan.png，其中 18 个是 py 爬虫，需 OK影视 python 版）
 - 小盒子4K：33 站（它远程 fan.txt 已 403 死链，只保留自带 jar 或不依赖它的站）
 - 外链 jar 能下到的：13 站，已一并镜像进我们仓库
 
