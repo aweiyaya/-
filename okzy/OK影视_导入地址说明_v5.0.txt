@@ -1,0 +1,37 @@
+OK影视 手机全量合并配置 v5.0（2026-12-27）
+====================================================
+
+【主地址（手机最新版 OK影视 / TVBox / FongMi 用）】
+https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/okzy_all_v5.0_20261227.json
+备用（把 gcore 换成 fastly）：
+https://fastly.jsdelivr.net/gh/aweiyaya/-@main/okzy/okzy_all_v5.0_20261227.json
+
+【老电视 OK影视 2.5.0（安卓4，只认 type=1 直连）继续用这个，不要换】
+https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/okzy_23sites_v4.2_20261225.json
+
+【这一版是什么】
+把 v4.2 的 23 个苹果CMS直连站 + 「大佬接口」里无 Guard 守护的 6 家爬虫配置合并成一个文件，共 520 站（直连 69 + 爬虫 451）。
+每个爬虫站都带自己的 jar 字段，jar 统一镜像到我们仓库 okzy/dalao_jars/ 下（jsDelivr 分发），不依赖别人原始链接。
+
+【来源构成】
+- 精选23站直连（v4.2 原样）：23 站
+- 宝盒：69 站（jar: baohe_BH1116.jar）
+- 潇洒：112 站（jar: xiaosa_spider.jar）
+- 影视仓（与二月红/茄子内容完全一致，只留一份）：37 站（jar: tan2_spider.php）
+- 肥猫：43 站（jar: feimao_2e31d.png）
+- 枫斗：197 站（jar: fengdou_18.jar，XBPQ 加密源由 jar 运行时解密）
+- 动漫：26 站（jar: dongman_fan.jar，其中 18 个是 py 爬虫，需 OK影视 python 版）
+- 小盒子4K：33 站（它远程 fan.txt 已 403 死链，只保留自带 jar 或不依赖它的站）
+- 外链 jar 能下到的：13 站，已一并镜像进我们仓库
+
+【没加 / 已剔除】
+- 饭太硬、王二小放牛娃、凯速、菜妮丝、小马(szyyds)：带原生 Guard 守护（.so + .guard），非配套壳可能检测闪退，全不要
+- 小盒子4K 依赖 fan.txt 的 20 站：spider 403 已死
+- 站点自带外部 jar 下不到/401/超时的 20 站：死链，丢了
+- 俊佬：jar 404；其余 24 条链接打不开的配置：无内容
+
+【使用提示】
+1. 手机/安卓5+ 装最新版 OK影视，优先 python 版（arm64_v8a），jar+js+py 都能跑。
+2. 设置 → 配置地址 → 粘贴主地址 → 确定。
+3. 爬虫站里不少是 App/网盘源（夸克、百度网盘、番茄之类），可能要登录网盘、带广告、清晰度不保证 1080P；
+   若加载慢或闪退，删掉这个配置换回 23 站直连即可。
