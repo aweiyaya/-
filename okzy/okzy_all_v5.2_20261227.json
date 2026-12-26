@@ -1057,20 +1057,6 @@
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
   },
   {
-   "key": "xs001",
-   "name": "配置 • 中心",
-   "type": 3,
-   "api": "csp_Config",
-   "searchable": 0,
-   "changeable": 0,
-   "indexs": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1.618
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
    "key": "xs002",
    "name": "本地 • 视频",
    "type": 3,
@@ -1412,137 +1398,6 @@
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
   },
   {
-   "key": "xs025",
-   "name": "玩偶 • 4K",
-   "type": 3,
-   "api": "csp_Wogg",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": {
-    "site": [
-     "https://www.wogg.live",
-     "https://woggpan.888484.xyz",
-     "https://wogg.xxooo.cf",
-     "https://woggpan.xxooo.cf"
-    ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs026",
-   "name": "快映 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": {
-    "site": [
-     "http://xsayang.fun",
-     "http://38.76.197.172:12521"
-    ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs027",
-   "name": "木偶 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": {
-    "site": [
-     "https://123.666291.xyz",
-     "https://666.666291.xyz",
-     "https://www.muou.site",
-     "https://www.muou.asia"
-    ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs028",
-   "name": "闪电 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": {
-    "site": [
-     "http://sd.sduc.live",
-     "http://go.sduc.store"
-    ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs029",
-   "name": "多多 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": {
-    "site": [
-     "https://tv.yydsys.top",
-     "https://tv.yydsys.cc",
-     "https://tv.214521.xyz"
-    ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs030",
-   "name": "虎斑 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": {
-    "site": [
-     "http://xhban.xyz",
-     "http://38.76.197.172:16969"
-    ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs031",
-   "name": "花卷 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShareHJ",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": {
-    "site": [
-     "https://www.hjzhencai.top",
-     "https://www.huanjuanwp.shop"
-    ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
    "key": "xs032",
    "name": "种子 • 4K",
    "type": 3,
@@ -1596,31 +1451,6 @@
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
   },
   {
-   "key": "xs035",
-   "name": "搬运 • 4K",
-   "type": 3,
-   "api": "csp_BanYunDao",
-   "searchable": 1,
-   "quickSearch": 1,
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs036",
-   "name": "指南 • 4K",
-   "type": 3,
-   "api": "csp_4KZhinan",
-   "searchable": 1,
-   "quickSearch": 1,
-   "ext": {
-    "site": [
-     "https://4kzn.com"
-    ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
    "key": "xs037",
    "name": "茉莉 • 4K",
    "type": 3,
@@ -1632,87 +1462,6 @@
      "https://www.hdmoli.com",
      "https://www.hdmoli.pro"
     ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs038",
-   "name": "泡沫 • 4K",
-   "type": 3,
-   "api": "csp_Pomo",
-   "searchable": 1,
-   "quickSearch": 1,
-   "ext": {
-    "site": [
-     "https://pomo.mom",
-     "https://pomo4k.mom",
-     "https://www.omo1.cc",
-     "https://www.omo2.cc",
-     "https://www.omo3.cc"
-    ]
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs039",
-   "name": "爱盼 • 4K",
-   "type": 3,
-   "api": "csp_AiPan",
-   "searchable": 1,
-   "quickSearch": 1,
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs040",
-   "name": "移动 • 4K",
-   "type": 3,
-   "api": "csp_Yidong4K",
-   "searchable": 1,
-   "quickSearch": 1,
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs041",
-   "name": "即刻 • 4K",
-   "type": 3,
-   "api": "csp_Jike",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "style": {
-    "type": "list"
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs042",
-   "name": "双星 • 4K",
-   "type": 3,
-   "api": "csp_ShuangXing",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "style": {
-    "type": "list"
-   },
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs043",
-   "name": "卡卡 • 4K",
-   "type": 3,
-   "api": "csp_KKPan",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "style": {
-    "type": "list"
    },
    "timeout": 60,
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
@@ -1988,184 +1737,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs072",
-   "name": "阿里 • 云盘",
-   "type": 3,
-   "api": "csp_PanAli",
-   "searchable": 0,
-   "filterable": 0,
-   "changeable": 0,
-   "style": {
-    "type": "list",
-    "ratio": 1.433
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs073",
-   "name": "夸克 • 网盘",
-   "type": 3,
-   "api": "csp_PanQuark",
-   "searchable": 0,
-   "filterable": 0,
-   "changeable": 0,
-   "style": {
-    "type": "list",
-    "ratio": 1.433
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs074",
-   "name": "UC • 网盘",
-   "type": 3,
-   "api": "csp_PanUC",
-   "searchable": 0,
-   "filterable": 0,
-   "changeable": 0,
-   "style": {
-    "type": "list",
-    "ratio": 1.433
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs075",
-   "name": "百度 • 网盘",
-   "type": 3,
-   "api": "csp_PanBaidu",
-   "searchable": 0,
-   "filterable": 0,
-   "changeable": 0,
-   "style": {
-    "type": "list",
-    "ratio": 1.433
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs076",
-   "name": "迅雷 • 云盘",
-   "type": 3,
-   "api": "csp_PanXunlei",
-   "searchable": 0,
-   "filterable": 0,
-   "changeable": 0,
-   "style": {
-    "type": "list",
-    "ratio": 1.433
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs077",
-   "name": "光鸭 • 云盘",
-   "type": 3,
-   "api": "csp_PanGuangya",
-   "searchable": 0,
-   "filterable": 0,
-   "changeable": 0,
-   "style": {
-    "type": "list",
-    "ratio": 1.433
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs078",
-   "name": "天翼 • 云盘",
-   "type": 3,
-   "api": "csp_PanTianyi",
-   "searchable": 0,
-   "filterable": 0,
-   "changeable": 0,
-   "style": {
-    "type": "list",
-    "ratio": 1.433
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs079",
-   "name": "123 • 云盘",
-   "type": 3,
-   "api": "csp_Pan123",
-   "searchable": 0,
-   "filterable": 0,
-   "changeable": 0,
-   "style": {
-    "type": "list",
-    "ratio": 1.433
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs080",
-   "name": "觅盘 • 搜索",
-   "type": 3,
-   "api": "csp_MiPan",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs081",
-   "name": "盘搜 • 搜索",
-   "type": 3,
-   "api": "csp_PanSou",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs082",
-   "name": "酷乐 • 搜索",
-   "type": 3,
-   "api": "csp_KuLe",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs083",
-   "name": "百酷 • 搜索",
-   "type": 3,
-   "api": "csp_Baiku",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs084",
-   "name": "趣盘 • 搜索",
-   "type": 3,
-   "api": "csp_QuPanSo",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-  },
-  {
-   "key": "xs085",
-   "name": "鬼鬼 • 搜索",
-   "type": 3,
-   "api": "csp_GuiGui",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60,
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/xiaosa_spider.png;md5;e0f7a48eceb1ae8362355dcee6f226a5"
   },
   {
@@ -2561,103 +2132,6 @@
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
   },
   {
-   "key": "yc001",
-   "name": "💖┃简搜┃4K💖",
-   "type": 3,
-   "api": "csp_JianSou",
-   "searchable": 1,
-   "filterable": 0,
-   "ext": {
-    "site": "http://118.89.172.248:8000",
-    "type": 0,
-    "name": " 简搜"
-   },
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
-  },
-  {
-   "key": "yc002",
-   "name": "💖┃至臻┃4K💖",
-   "type": 3,
-   "api": "csp_PanCms",
-   "searchable": 1,
-   "filterable": 1,
-   "ext": "{\"site\":[\"http://118.89.172.248:22776\"],\"name\":\"网盘CMS\"}",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
-  },
-  {
-   "key": "yc003",
-   "name": "💖┃花卷┃4K💖",
-   "type": 3,
-   "api": "csp_HjZhenCai",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\"}",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
-  },
-  {
-   "key": "yc004",
-   "name": "💖┃玩偶┃4K💖",
-   "type": 3,
-   "api": "csp_WoggSite",
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 15,
-   "changeable": 0,
-   "ext": "ewogICJzaXRlX3VybHMiOiBbCiAgICAiaHR0cHM6Ly93d3cud29nZy5saXZlIiwKICAgICJodHRwczovL3dvZ2dwYW4uMzMzMjMyLnh5ei8iLAogICAgImh0dHBzOi8vd3d3LndvZ2cubmV0IgogIF0sCiAgInRva2VuIjogIiIsCiAgInVjQ29va2llIjogIiIsCiAgInF1YXJrQ29va2llIjogIiIKfQ==",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
-  },
-  {
-   "key": "yc005",
-   "name": "💖┃木偶┃4K💖",
-   "type": 3,
-   "api": "csp_PanCms",
-   "searchable": 1,
-   "filterable": 1,
-   "ext": "{\"site\":[\"https://www.muoua.top\",\"https://666.666291.xyz\",\"https://333.333291.xyz\",\"https://www.muou.asia\"],\"name\":\"网盘CMS\"}",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
-  },
-  {
-   "key": "yc006",
-   "name": "💖┃多多┃4K💖",
-   "type": 3,
-   "api": "csp_PanCms",
-   "searchable": 1,
-   "filterable": 1,
-   "ext": "{\"site\":[\"https://tv.yydsys.top\",\"https://tv.yydsys.cc\",\"https://tv.214521.xyz\"],\"name\":\"网盘CMS\"}",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
-  },
-  {
-   "key": "yc007",
-   "name": "💖┃快映┃4K💖",
-   "type": 3,
-   "api": "csp_PanCms",
-   "searchable": 1,
-   "filterable": 1,
-   "ext": "{\"site\":[\"http://38.76.197.172:12521\"],\"name\":\"网盘CMS\"}",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
-  },
-  {
-   "key": "yc008",
-   "name": "💖┃虎斑┃4K💖",
-   "type": 3,
-   "api": "csp_PanCms",
-   "searchable": 1,
-   "filterable": 1,
-   "ext": "{\"site\":[\"http://38.76.197.172:16969\"],\"name\":\"网盘CMS\"}",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
-  },
-  {
-   "key": "yc009",
-   "name": "💖┃剧透┃4K💖",
-   "type": 3,
-   "api": "csp_Star2",
-   "searchable": 1,
-   "filterable": 0,
-   "ext": "{\"site\":[\"https://1.star2.cn\"],\"name\":\"剧透社\"}",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/tan2_spider.php;md5;59854dd7049cc5fabb90e6ea28f0c959"
-  },
-  {
    "key": "yc010",
    "name": "🍂┃瓜子┃秒播",
    "type": 3,
@@ -3023,50 +2497,6 @@
    "api": "csp_YGP",
    "playerType": 2,
    "searchable": 0,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/feimao_2e31d.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
-  },
-  {
-   "key": "fm002",
-   "name": "🐼┃配置┃中心",
-   "type": 3,
-   "api": "csp_Config",
-   "playerType": 2,
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/feimao_2e31d.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
-  },
-  {
-   "key": "fm003",
-   "name": "🐼┃网盘┃应用",
-   "type": 3,
-   "timeout": 30,
-   "api": "csp_PanMarket",
-   "searchable": 0,
-   "style": {
-    "type": "list"
-   },
-   "ext": {
-    "categories": [
-     {
-      "name": "肥猫本地包",
-      "url": "https://pan.quark.cn/s/3b4132a01b9e"
-     },
-     {
-      "name": "Fongmi影视",
-      "url": "https://pan.quark.cn/s/7129866d8655"
-     },
-     {
-      "name": "OK影视",
-      "url": "https://pan.quark.cn/s/cc286c991136"
-     },
-     {
-      "name": "Kazumi",
-      "url": "https://pan.quark.cn/s/e77ca870e15e"
-     },
-     {
-      "name": "LxMusic",
-      "url": "https://pan.quark.cn/s/c24085164146"
-     }
-    ]
-   },
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/feimao_2e31d.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
@@ -3449,22 +2879,6 @@
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/feimao_2e31d.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
-   "key": "fm035",
-   "name": "🌖┃米搜┃网盘",
-   "type": 3,
-   "api": "csp_MiSou",
-   "ext": "http://127.0.0.1:9978/file/fatcat/kk.txt",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/feimao_2e31d.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
-  },
-  {
-   "key": "fm036",
-   "name": "🚃┃盘搜┃网盘",
-   "type": 3,
-   "api": "csp_PanSearch",
-   "ext": "http://127.0.0.1:9978/file/fatcat/token.txt",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/feimao_2e31d.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
-  },
-  {
    "key": "fm037",
    "name": "📚┃儿童┃启蒙",
    "type": 3,
@@ -3572,13 +2986,6 @@
    "name": "📺悟圣短剧",
    "type": 3,
    "api": "http://xn--oev29b.top/files/py/悟圣短剧.py",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/fengdou_18.png;md5;a81c03da23212c9ffc8a699465dedc8b"
-  },
-  {
-   "key": "fd003",
-   "name": "📺[4K]山楂影视",
-   "type": 3,
-   "api": "http://xn--oev29b.top/files/py/山楂影视.py",
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/fengdou_18.png;md5;a81c03da23212c9ffc8a699465dedc8b"
   },
   {
@@ -4627,22 +4034,6 @@
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/fengdou_18.png;md5;a81c03da23212c9ffc8a699465dedc8b"
   },
   {
-   "key": "fd099",
-   "name": "枫叶🍎4K",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xn--oev29b.top/files/json/枫叶影视.json",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/fengdou_18.png;md5;a81c03da23212c9ffc8a699465dedc8b"
-  },
-  {
-   "key": "fd100",
-   "name": "菜菜🍎4K",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xn--oev29b.top/files/json/菜菜影视.json",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/fengdou_18.png;md5;a81c03da23212c9ffc8a699465dedc8b"
-  },
-  {
    "key": "fd101",
    "name": "低端影视",
    "type": 3,
@@ -5669,13 +5060,6 @@
    "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/dongman_fan.png;md5;88c55af008dbd9344f3cf95e6f426a2a"
   },
   {
-   "key": "xhz000",
-   "name": "🔥聚玩盒子4K",
-   "type": 3,
-   "api": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js",
-   "ext": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/douban.js"
-  },
-  {
    "key": "xhz009",
    "name": "📺┃网红┃直播",
    "type": 3,
@@ -5701,26 +5085,6 @@
    "api": "https://video.adminqt.cn/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1
-  },
-  {
-   "key": "xhz017",
-   "name": "🌙┃夸克┃影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/dalao_jars/ext_bb155c3f_1.png;md5;bb155c3f0133bbce4756ad52003f5968",
-   "ext": {
-    "分类url": "https://www.freeok.vip/vod-show/{cateId}-{area}-------{catePg}---{year}.html",
-    "分类": "FREE电影&FREE剧集&FREE动漫&FREE综艺&FREE短剧&FREE少儿",
-    "分类值": "1&2&3&4&12&5",
-    "播放请求头": "User-Agent$Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36",
-    "副标题": "<div class=\"module-item-note\">&&</div>",
-    "嗅探词": "m3u8#.m3u8#.mp4#freeok.mp4#/obj/",
-    "线路数组": "data-dropdown-value=&&</div>[不包含:夸克]",
-    "线路标题": "<span>&&</small>",
-    "导演": "导演：&&</div>",
-    "主演": "主演：&&</div>",
-    "简介": "<p>&&</p>"
-   }
   },
   {
    "key": "xhz018",
