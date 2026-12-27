@@ -10,10 +10,9 @@
 
 二、怎么用（电视 / 手机软件里导入这一个地址即可）
 ------------------------------------------------
-主地址（gcore，推荐）：
-https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/vod_noads_v1.m3u
-备用（fastly，同路径换域名）：
-https://fastly.jsdelivr.net/gh/aweiyaya/-@main/okzy/vod_noads_v1.m3u
+主地址（fastly，推荐，实测 1~4 秒打开）：
+https://fastly.jsdelivr.net/gh/aweiyaya/-@main/okzy/vod_noads_v1.1.m3u
+（gcore 版：https://gcore.jsdelivr.net/gh/aweiyaya/-@main/okzy/vod_noads_v1.m3u —— 实测 gcore 对这批新单集冷缓存经常超时，不推荐；v1.1 与 v1 内容相同，只是单集地址全换成 fastly 域名）
 
 分组名统一带“｜去广告”后缀，例如：
   电视剧-亮剑（2005）｜去广告
