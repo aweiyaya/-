@@ -1,0 +1,10 @@
+﻿# 卫视弱源备选（2027-01-01 实测偏卡，不推荐；主清单里已剔除，仅留底备用）
+# 注：三沙/康巴/大湾区/海峡/农林 公开源里没找到既真直播又清晰的，介意的别加
+
+## 卫视弱源备选（不推荐）
+卫视弱源备选（不推荐）,#genre#
+三沙卫视,http://tpc.x3322.net:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+康巴卫视,http://110.185.237.164:8888/hls/30/index.m3u8
+大湾区卫视,http://120.238.84.45:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+海峡卫视,http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8
+农林卫视,http://gxlive.snrtv.com/nlws-SD.m3u8
